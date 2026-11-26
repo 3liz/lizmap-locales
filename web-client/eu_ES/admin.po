@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Lizmap locales\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-06 18:39++0000\n"
+"POT-Creation-Date: 2026-11-26 18:50++0000\n"
 "PO-Revision-Date: 2016-04-05 14:51+0000\n"
 "Last-Translator: rldhont <rldhont@gmail.com>, 2016\n"
 "Language-Team: Basque (http://app.transifex.com/3liz-1/lizmap-locales/language/eu/)\n"
@@ -2011,6 +2011,13 @@ msgid ""
 "requests given in Lizmap configuration is not correct."
 msgstr ""
 
+#: admin~admin.server.information.qgis.test.http.error
+msgctxt "admin~admin.server.information.qgis.test.http.error"
+msgid ""
+"QGIS server is currently unreachable. Check that it is running correctly. "
+"This may also be caused by a network configuration issue."
+msgstr ""
+
 #: admin~admin.server.information.qgis.test.ok
 msgctxt "admin~admin.server.information.qgis.test.ok"
 msgid ""
@@ -2359,6 +2366,18 @@ msgid ""
 "Someone has requested a Lizmap account to be able to access the maps, with "
 "the login %s and the e-mail %s."
 msgstr "Norbaitek Lizmap kontu bat eskatu du mapak sar ahal izateko,s% loginarekin eta s% emailarekin."
+
+#: admin~user.email.admin.newsamlaccount.body
+msgctxt "admin~user.email.admin.newsamlaccount.body"
+msgid ""
+"A new user has been authenticated with SAML and his account has been "
+"created, with the login %s and the e-mail %s."
+msgstr ""
+
+#: admin~user.email.admin.newsamlaccount.subject
+msgctxt "admin~user.email.admin.newsamlaccount.subject"
+msgid "Lizmap - A new account has been created automatically"
+msgstr ""
 
 #: admin~user.email.admin.subject
 msgctxt "admin~user.email.admin.subject"
