@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Lizmap Web Client 3.9 admin\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-24 13:52++0000\n"
+"POT-Creation-Date: 2026-12-16 16:17++0000\n"
 "PO-Revision-Date: 2025-01-24 10:32+0000\n"
 "Last-Translator: Igor Sorocean <sorocean.igor@gmail.com>, 2026\n"
 "Language-Team: Romanian (https://app.transifex.com/3liz-1/teams/62012/ro/)\n"
@@ -113,8 +113,8 @@ msgstr "Configurare Lizmap"
 
 #: admin~admin.configuration.repository.label
 msgctxt "admin~admin.configuration.repository.label"
-msgid "Repository"
-msgstr "Depozit de date"
+msgid "Repositories"
+msgstr ""
 
 #: admin~admin.configuration.services.adminContactEmail.label
 msgctxt "admin~admin.configuration.services.adminContactEmail.label"
@@ -1943,6 +1943,16 @@ msgstr ""
 "Serverul QGIS nu este instalat corect pe serverul dvs. sau adresa URL pentru"
 " solicitările OGC furnizată în configurația Lizmap nu este corectă."
 
+#: admin~admin.server.information.qgis.test.http.error
+msgctxt "admin~admin.server.information.qgis.test.http.error"
+msgid ""
+"QGIS server is currently unreachable. Check that it is running correctly. "
+"This may also be caused by a network configuration issue."
+msgstr ""
+"Serverul QGIS nu este accesibil în acest moment. Verifică dacă funcționează "
+"corect. Această problemă poate fi cauzată și de o problemă de configurare a "
+"rețelei."
+
 #: admin~admin.server.information.qgis.test.ok
 msgctxt "admin~admin.server.information.qgis.test.ok"
 msgid ""
@@ -2211,6 +2221,20 @@ msgid ""
 msgstr ""
 "Cineva a solicitat un cont Lizmap pentru a putea accesa hărțile, cu "
 "autentificarea %s și adresa de e-mail %s."
+
+#: admin~user.email.admin.newsamlaccount.body
+msgctxt "admin~user.email.admin.newsamlaccount.body"
+msgid ""
+"A new user has been authenticated with SAML and his account has been "
+"created, with the login %s and the e-mail %s."
+msgstr ""
+"Un utilizator nou a fost autentificat prin SAML și i s-a creat contul, cu "
+"numele de utilizator %s și adresa de e-mail %s."
+
+#: admin~user.email.admin.newsamlaccount.subject
+msgctxt "admin~user.email.admin.newsamlaccount.subject"
+msgid "Lizmap - A new account has been created automatically"
+msgstr "Lizmap - A fost creat automat un cont nou"
 
 #: admin~user.email.admin.subject
 msgctxt "admin~user.email.admin.subject"

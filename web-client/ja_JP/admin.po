@@ -1,13 +1,13 @@
 # Translators:
-# 山本　竜三 <ryu@yamakun.net>, 2025
+# 山本　竜三 <ryu@yamakun.net>, 2026
 # 
 msgid ""
 msgstr ""
 "Project-Id-Version: Lizmap Web Client 3.9 admin\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-24 13:52++0000\n"
+"POT-Creation-Date: 2026-12-16 16:17++0000\n"
 "PO-Revision-Date: 2025-01-24 10:32+0000\n"
-"Last-Translator: 山本　竜三 <ryu@yamakun.net>, 2025\n"
+"Last-Translator: 山本　竜三 <ryu@yamakun.net>, 2026\n"
 "Language-Team: Japanese (https://app.transifex.com/3liz-1/teams/62012/ja/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -28,7 +28,7 @@ msgstr "キャッシュ‎削除"
 #: admin~admin.cache.button.remove.repository.cache.tooltip
 msgctxt "admin~admin.cache.button.remove.repository.cache.tooltip"
 msgid "Remove the cache related to the layers tiles"
-msgstr ""
+msgstr "レイヤータイルに関連するキャッシュを削除します"
 
 #: admin~admin.cache.layer.removed
 msgctxt "admin~admin.cache.layer.removed"
@@ -65,7 +65,7 @@ msgstr "変更"
 #: admin~admin.configuration.button.modify.repository.tooltip
 msgctxt "admin~admin.configuration.button.modify.repository.tooltip"
 msgid "Change the settings of this repository"
-msgstr ""
+msgstr "このリポジトリの設定を変更する"
 
 #: admin~admin.configuration.button.modify.service.label
 msgctxt "admin~admin.configuration.button.modify.service.label"
@@ -90,7 +90,7 @@ msgstr "削除"
 #: admin~admin.configuration.button.remove.repository.tooltip
 msgctxt "admin~admin.configuration.button.remove.repository.tooltip"
 msgid "Remove this repository (it will not delete the files from the server)"
-msgstr ""
+msgstr "このリポジトリを削除します (サーバーからファイルは削除されません)"
 
 #: admin~admin.configuration.button.view.repository.label
 msgctxt "admin~admin.configuration.button.view.repository.label"
@@ -100,7 +100,7 @@ msgstr "表示"
 #: admin~admin.configuration.button.view.repository.tooltip
 msgctxt "admin~admin.configuration.button.view.repository.tooltip"
 msgid "Open the landing page with only this repository"
-msgstr ""
+msgstr "このリポジトリのみを使用してランディング ページを開きます"
 
 #: admin~admin.configuration.h1
 msgctxt "admin~admin.configuration.h1"
@@ -109,8 +109,8 @@ msgstr "Lizmapの設定‎"
 
 #: admin~admin.configuration.repository.label
 msgctxt "admin~admin.configuration.repository.label"
-msgid "Repository"
-msgstr "リポジトリ"
+msgid "Repositories"
+msgstr ""
 
 #: admin~admin.configuration.services.adminContactEmail.label
 msgctxt "admin~admin.configuration.services.adminContactEmail.label"
@@ -121,7 +121,7 @@ msgstr "‎管理者のメール‎"
 msgctxt ""
 "admin~admin.configuration.services.allowUserAccountRequests.help.deactivated"
 msgid "This option is deactivated because of the use of LDAP authentication"
-msgstr ""
+msgstr "LDAP 認証を使用するため、このオプションは無効になっています。"
 
 #: admin~admin.configuration.services.allowUserAccountRequests.label
 msgctxt "admin~admin.configuration.services.allowUserAccountRequests.label"
@@ -166,7 +166,7 @@ msgstr "‎サービス‎"
 #: admin~admin.configuration.services.onlyMaps.label
 msgctxt "admin~admin.configuration.services.onlyMaps.label"
 msgid "Disable landing page"
-msgstr ""
+msgstr "ランディングページを無効にする"
 
 #: admin~admin.configuration.services.rootRepositories.label
 msgctxt "admin~admin.configuration.services.rootRepositories.label"
@@ -201,7 +201,7 @@ msgstr "‎プロジェクト‎"
 #: admin~admin.configuration.services.section.qgis.label
 msgctxt "admin~admin.configuration.services.section.qgis.label"
 msgid "QGIS server"
-msgstr ""
+msgstr "QGIS サーバー"
 
 #: admin~admin.configuration.services.section.system.label
 msgctxt "admin~admin.configuration.services.section.system.label"
@@ -257,7 +257,7 @@ msgstr "リポジトリの変更‎"
 msgctxt ""
 "admin~admin.form.admin_section.message.accessControlAllowOrigin.bad.domain"
 msgid "Content is not a valid URL or a list of URLs."
-msgstr ""
+msgstr "コンテンツは有効な URL または URL のリストではありません。"
 
 #: admin~admin.form.admin_section.message.configure.rights
 msgctxt "admin~admin.form.admin_section.message.configure.rights"
@@ -282,13 +282,13 @@ msgstr "(%s‎関係す（複数）グループ)‎"
 #: admin~admin.form.admin_section.message.data.saved
 msgctxt "admin~admin.form.admin_section.message.data.saved"
 msgid "The repository data has been saved."
-msgstr ""
+msgstr "リポジトリデータが保存されました。"
 
 #: admin~admin.form.admin_section.message.iframeEmbedAllowOrigin.bad.domain
 msgctxt ""
 "admin~admin.form.admin_section.message.iframeEmbedAllowOrigin.bad.domain"
 msgid "Content is not '*' or a valid URL or a list of URLs."
-msgstr ""
+msgstr "コンテンツは「*」、有効な URL、または URL のリストではありません。"
 
 #: admin~admin.form.admin_section.message.path.not_authorized
 msgctxt "admin~admin.form.admin_section.message.path.not_authorized"
@@ -315,12 +315,16 @@ msgid ""
 "Origin Resource Sharing. Read the article on Wikipedia "
 "https://wikipedia.org/wiki/Cross-origin_resource_sharing"
 msgstr ""
+"「https://domain1.com,https://www.domain2.com'. 」のように、カンマで区切られた URL "
+"のリスト。パスとクエリ パラメーターは URL から削除されます。この設定は、CORS ヘッダー (Cross Origin Resource "
+"Sharing) に影響します。ウィキペディアの記事を読む https://wikipedia.org/wiki/Cross-"
+"origin_resource_sharing"
 
 #: admin~admin.form.admin_section.repository.accessControlAllowOrigin.label
 msgctxt ""
 "admin~admin.form.admin_section.repository.accessControlAllowOrigin.label"
 msgid "List of websites allowed to access the map services (WMS/WMTS/WFS…)"
-msgstr ""
+msgstr "地図サービス (WMS/WMTS/WFS…) へのアクセスが許可されている Web サイトのリスト"
 
 #: admin~admin.form.admin_section.repository.allowUserDefinedThemes.label
 msgctxt ""
@@ -335,6 +339,8 @@ msgid ""
 "and 0-9 (no space, no special character). This identifier can not be edited "
 "later."
 msgstr ""
+"リポジトリの一意の識別子。a ～ z と 0 ～ 9 の文字のみを含める必要があります "
+"(スペースや特殊文字は含まれません)。この識別子は後で編集することはできません。"
 
 #: admin~admin.form.admin_section.repository.iframeEmbedAllowOrigin.help
 msgctxt ""
@@ -344,22 +350,24 @@ msgid ""
 "'https://domain1.com,https://www.domain2.com' or '*' to allow all website. "
 "Path and query parameters will be removed from the URL."
 msgstr ""
+"すべての Web サイトを許可する場合は、「https://domain1.com,https://www.domain2.com' "
+"」または「*」のように、カンマで区切られた URL のリスト。パスとクエリ パラメータは URL から削除されます。"
 
 #: admin~admin.form.admin_section.repository.iframeEmbedAllowOrigin.label
 msgctxt ""
 "admin~admin.form.admin_section.repository.iframeEmbedAllowOrigin.label"
 msgid "List of websites allowed to embed iframe"
-msgstr ""
+msgstr "iframe の埋め込みが許可されている Web サイトのリスト"
 
 #: admin~admin.form.admin_section.repository.label
 msgctxt "admin~admin.form.admin_section.repository.label"
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #: admin~admin.form.admin_section.repository.label.help
 msgctxt "admin~admin.form.admin_section.repository.label.help"
 msgid "Repository label, which will be displayed in the interface"
-msgstr ""
+msgstr "リポジトリラベル。インターフェースに表示されます。"
 
 #: admin~admin.form.admin_section.repository.label.label
 msgctxt "admin~admin.form.admin_section.repository.label.label"
@@ -371,12 +379,12 @@ msgctxt "admin~admin.form.admin_section.repository.path.help"
 msgid ""
 "The directory in which QGIS projects and Lizmap configuration file must be "
 "stored."
-msgstr ""
+msgstr "QGIS プロジェクトと Lizmap 構成ファイルを保存する必要があるディレクトリ。"
 
 #: admin~admin.form.admin_section.repository.path.invalid
 msgctxt "admin~admin.form.admin_section.repository.path.invalid"
 msgid "Path not found"
-msgstr ""
+msgstr "パスが見つかりません"
 
 #: admin~admin.form.admin_section.repository.path.label
 msgctxt "admin~admin.form.admin_section.repository.path.label"
@@ -422,7 +430,7 @@ msgstr "‎電子メールの送信者アドレス‎"
 #: admin~admin.form.admin_services.adminSenderEmail.readonly.help
 msgctxt "admin~admin.form.admin_services.adminSenderEmail.readonly.help"
 msgid "E-mail address used to send e-mails. It cannot be modified."
-msgstr ""
+msgstr "電子メールの送信に使用される電子メール アドレス。変更することはできません。"
 
 #: admin~admin.form.admin_services.adminSenderName.help
 msgctxt "admin~admin.form.admin_services.adminSenderName.help"
@@ -469,6 +477,7 @@ msgid ""
 "Redis database index: integer ≥ 0, optional (used if Redis is chosen for the"
 " cache storage)"
 msgstr ""
+"Redis データベース インデックス: 整数 ≥ 0、オプション (キャッシュ ストレージとして Redis が選択されている場合に使用)"
 
 #: admin~admin.form.admin_services.cacheRedisDb.label
 msgctxt "admin~admin.form.admin_services.cacheRedisDb.label"
@@ -535,7 +544,7 @@ msgstr "Redis"
 #: admin~admin.form.admin_services.cacheStorageType.sqlite.label
 msgctxt "admin~admin.form.admin_services.cacheStorageType.sqlite.label"
 msgid "SQLite database"
-msgstr ""
+msgstr "SQLiteデータベース"
 
 #: admin~admin.form.admin_services.debugMode.0.label
 msgctxt "admin~admin.form.admin_services.debugMode.0.label"
@@ -585,17 +594,17 @@ msgctxt "admin~admin.form.admin_services.emails.server.help"
 msgid ""
 "Be sure the web server is able to send emails or setup SMTP parameters into "
 "the configuration files of Lizmap."
-msgstr ""
+msgstr "Web サーバーが電子メールを送信できるか、 Lizmapの構成ファイルに SMTP パラメーターを設定できることを確認してください。"
 
 #: admin~admin.form.admin_services.googleTag.help
 msgctxt "admin~admin.form.admin_services.googleTag.help"
 msgid "The Google Tag starts with 'G-'."
-msgstr ""
+msgstr "Googleタグは「G-」で始まります。"
 
 #: admin~admin.form.admin_services.googleTag.label
 msgctxt "admin~admin.form.admin_services.googleTag.label"
 msgid "Google Tag"
-msgstr ""
+msgstr "Googleタグ"
 
 #: admin~admin.form.admin_services.h1
 msgctxt "admin~admin.form.admin_services.h1"
@@ -639,7 +648,7 @@ msgstr "‎データが保存されました。‎"
 #: admin~admin.form.admin_services.message.wmsPublicUrlList.wrong
 msgctxt "admin~admin.form.admin_services.message.wmsPublicUrlList.wrong"
 msgid "The WMS subdomain URLs structure is not valid."
-msgstr ""
+msgstr "WMS サブドメイン URL 構造が無効です。"
 
 #: admin~admin.form.admin_services.no.label
 msgctxt "admin~admin.form.admin_services.no.label"
@@ -659,19 +668,19 @@ msgstr "‎オン‎"
 #: admin~admin.form.admin_services.onlyMaps.help
 msgctxt "admin~admin.form.admin_services.onlyMaps.help"
 msgid "If set to \"On\", no landing page will be available."
-msgstr ""
+msgstr "「オン」に設定すると、ランディング ページは使用できなくなります。"
 
 #: admin~admin.form.admin_services.onlyMaps.label
 msgctxt "admin~admin.form.admin_services.onlyMaps.label"
 msgid "Disable landing page"
-msgstr ""
+msgstr "ランディングページを無効にする"
 
 #: admin~admin.form.admin_services.projectSwitcher.help
 msgctxt "admin~admin.form.admin_services.projectSwitcher.help"
 msgid ""
 "With a new button in the left menu, it is possible to navigate to another "
 "project, keeping the same extent and scale."
-msgstr ""
+msgstr "左側のメニューの新しいボタンを使用すると、同じ範囲とスケールを維持したまま別のプロジェクトに移動できます。"
 
 #: admin~admin.form.admin_services.projectSwitcher.label
 msgctxt "admin~admin.form.admin_services.projectSwitcher.label"
@@ -686,7 +695,7 @@ msgstr "‎QGISサーバーバージョン‎"
 #: admin~admin.form.admin_services.relativeWMSPath.label
 msgctxt "admin~admin.form.admin_services.relativeWMSPath.label"
 msgid "Does the server use a relative path from the root folder?"
-msgstr ""
+msgstr "サーバーはルート フォルダーからの相対パスを使用しますか?"
 
 #: admin~admin.form.admin_services.requestProxy.disabled
 msgctxt "admin~admin.form.admin_services.requestProxy.disabled"
@@ -760,6 +769,8 @@ msgid ""
 "height (in pixels). A recommended value is 1920 (HD size). The maximum value"
 " is 3840 and the minimum value is 480."
 msgstr ""
+"フィーチャの編集時にアップロードされる画像は、この最大幅と高さ (ピクセル単位) になります。推奨値は 1920 (HD サイズ) です。最大値は "
+"3840、最小値は 480 です。"
 
 #: admin~admin.form.admin_services.uploadedImageMaxWidthHeight.label
 msgctxt "admin~admin.form.admin_services.uploadedImageMaxWidthHeight.label"
@@ -830,7 +841,7 @@ msgstr "‎ヘッダー - 背景色‎"
 #: admin~admin.form.admin_theme.headerBackgroundImage.help
 msgctxt "admin~admin.form.admin_theme.headerBackgroundImage.help"
 msgid "The image to be used for the header background (400 ko maximum)."
-msgstr ""
+msgstr "ヘッダーの背景に使用する画像（最大400ko）。"
 
 #: admin~admin.form.admin_theme.headerBackgroundImage.label
 msgctxt "admin~admin.form.admin_theme.headerBackgroundImage.label"
@@ -840,7 +851,7 @@ msgstr "‎ヘッダー - 背景画像‎"
 #: admin~admin.form.admin_theme.headerLogo.help
 msgctxt "admin~admin.form.admin_theme.headerLogo.help"
 msgid "The image to be used for the header logo (200 ko maximum)."
-msgstr ""
+msgstr "ヘッダーロゴに使用する画像（最大200コ）。"
 
 #: admin~admin.form.admin_theme.headerLogo.label
 msgctxt "admin~admin.form.admin_theme.headerLogo.label"
@@ -884,6 +895,9 @@ msgid ""
 "examples/tools/color-picker/\" target=\"_blank\">colorpicker</a> (e.g. "
 "<code>rgb(148 193 31 / 0.5)</code>)."
 msgstr ""
+"この <a href=\"https://mdn.github.io/css-examples/tools/color-picker/\" "
+"target=\"_blank\">colorpicker</a> で色を選択できます (例: <code>rgb(148 193 31 / "
+"0.5)</code>)。"
 
 #: admin~admin.form.admin_theme.menuBackgroundColor.help
 msgctxt "admin~admin.form.admin_theme.menuBackgroundColor.help"
@@ -923,54 +937,54 @@ msgstr "管理"
 #: admin~admin.landingPageContent.authed
 msgctxt "admin~admin.landingPageContent.authed"
 msgid "Content for authenticated users"
-msgstr ""
+msgstr "認証されたユーザー向けのコンテンツ"
 
 #: admin~admin.landingPageContent.error.save
 msgctxt "admin~admin.landingPageContent.error.save"
 msgid "Error while saving the landing page contents"
-msgstr ""
+msgstr "ランディング ページのコンテンツを保存中にエラーが発生しました"
 
 #: admin~admin.landingPageContent.error.submit
 msgctxt "admin~admin.landingPageContent.error.submit"
 msgid ""
 "An error occurred while saving the content. Your session has been "
 "terminated, please retry."
-msgstr ""
+msgstr "コンテンツの保存中にエラーが発生しました。セッションは終了しました。再試行してください。"
 
 #: admin~admin.landingPageContent.group.bottom
 msgctxt "admin~admin.landingPageContent.group.bottom"
 msgid "Bottom of the landing page"
-msgstr ""
+msgstr "ランディングページの下部"
 
 #: admin~admin.landingPageContent.group.top
 msgctxt "admin~admin.landingPageContent.group.top"
 msgid "Top of the landing page"
-msgstr ""
+msgstr "ランディングページのトップ"
 
 #: admin~admin.landingPageContent.saved
 msgctxt "admin~admin.landingPageContent.saved"
 msgid "Content of the landing page has been saved"
-msgstr ""
+msgstr "ランディング ページのコンテンツが保存されました"
 
 #: admin~admin.landingPageContent.unauthed
 msgctxt "admin~admin.landingPageContent.unauthed"
 msgid "Content for unauthenticated users"
-msgstr ""
+msgstr "認証されていないユーザー向けのコンテンツ"
 
 #: admin~admin.landingPageContent.unauthed.position
 msgctxt "admin~admin.landingPageContent.unauthed.position"
 msgid "Add content for unauthenticated user to authenticated users"
-msgstr ""
+msgstr "認証されていないユーザー向けのコンテンツを認証済みユーザーに追加する"
 
 #: admin~admin.landingPageContent.unauthed.position.after
 msgctxt "admin~admin.landingPageContent.unauthed.position.after"
 msgid "After content for authenticated"
-msgstr ""
+msgstr "認証後のコンテンツ"
 
 #: admin~admin.landingPageContent.unauthed.position.before
 msgctxt "admin~admin.landingPageContent.unauthed.position.before"
 msgid "Before content for authenticated"
-msgstr ""
+msgstr "認証済みコンテンツの前"
 
 #: admin~admin.landingPageContent.unauthed.position.no
 msgctxt "admin~admin.landingPageContent.unauthed.position.no"
@@ -980,42 +994,42 @@ msgstr "‎いいえ‎"
 #: admin~admin.log.qgis_login.hide
 msgctxt "admin~admin.log.qgis_login.hide"
 msgid "Hide QGIS login events"
-msgstr ""
+msgstr "QGIS ログイン イベントを非表示にする"
 
 #: admin~admin.log.qgis_login.show
 msgctxt "admin~admin.log.qgis_login.show"
 msgid "Show QGIS login events"
-msgstr ""
+msgstr "QGIS ログイン イベントを表示する"
 
 #: admin~admin.logs.admin.file.erase
 msgctxt "admin~admin.logs.admin.file.erase"
 msgid "Erase the admin log file"
-msgstr ""
+msgstr "管理者ログファイルを消去する"
 
 #: admin~admin.logs.admin.file.erase.confirm
 msgctxt "admin~admin.logs.admin.file.erase.confirm"
 msgid "Are you sure you want to erase the admin log file?"
-msgstr ""
+msgstr "管理者ログ ファイルを消去してもよろしいですか?"
 
 #: admin~admin.logs.admin.file.erase.ok
 msgctxt "admin~admin.logs.admin.file.erase.ok"
 msgid "The admin log file has successfully been erased."
-msgstr ""
+msgstr "管理者ログ ファイルは正常に消去されました。"
 
 #: admin~admin.logs.admin.no.delete.right
 msgctxt "admin~admin.logs.admin.no.delete.right"
 msgid "You have no right to delete the logs."
-msgstr ""
+msgstr "ログを削除する権利はありません。"
 
 #: admin~admin.logs.admin.sentence
 msgctxt "admin~admin.logs.admin.sentence"
 msgid "Last lines of the admin log file"
-msgstr ""
+msgstr "管理ログ ファイルの最後の行"
 
 #: admin~admin.logs.admin.title
 msgctxt "admin~admin.logs.admin.title"
 msgid "Admin log"
-msgstr ""
+msgstr "管理者ログ"
 
 #: admin~admin.logs.content
 msgctxt "admin~admin.logs.content"
@@ -1050,12 +1064,12 @@ msgstr "‎ログの詳細‎"
 #: admin~admin.logs.email.editionDeleteFeature.body
 msgctxt "admin~admin.logs.email.editionDeleteFeature.body"
 msgid "A user has deleted a feature."
-msgstr ""
+msgstr "ユーザーが機能を削除しました。"
 
 #: admin~admin.logs.email.editionSaveFeature.body
 msgctxt "admin~admin.logs.email.editionSaveFeature.body"
 msgid "A user has created or modified a feature."
-msgstr ""
+msgstr "ユーザーが機能を作成または変更しました。"
 
 #: admin~admin.logs.email.login.body
 msgctxt "admin~admin.logs.email.login.body"
@@ -1100,7 +1114,7 @@ msgstr "‎ログテーブル‎%s‎が正常に削除されました。‎"
 #: admin~admin.logs.error.sentence
 msgctxt "admin~admin.logs.error.sentence"
 msgid "Last lines of the error log file"
-msgstr ""
+msgstr "エラーログファイルの最後の行"
 
 #: admin~admin.logs.error.title
 msgctxt "admin~admin.logs.error.title"
@@ -1115,7 +1129,7 @@ msgstr "エクスポート"
 #: admin~admin.logs.file.too.big
 msgctxt "admin~admin.logs.file.too.big"
 msgid "The log file is too big. Consider using log rotation for this log."
-msgstr ""
+msgstr "ログファイルが大きすぎます。このログに対してログ ローテーションを使用することを検討してください。"
 
 #: admin~admin.logs.first_page
 msgctxt "admin~admin.logs.first_page"
@@ -1160,7 +1174,7 @@ msgstr "‎タイムスタンプ‎"
 #: admin~admin.logs.title
 msgctxt "admin~admin.logs.title"
 msgid "Logs"
-msgstr ""
+msgstr "ログ"
 
 #: admin~admin.logs.user
 msgctxt "admin~admin.logs.user"
@@ -1224,6 +1238,8 @@ msgid ""
 "because they need an update from the GIS administrator. Please read the "
 "guidelines about colours by clicking on the button \"%s\"."
 msgstr ""
+"以下にリストされている一部のプロジェクトは、GIS 管理者による更新が必要なため、メイン Web インターフェイスに表示できません。 "
+"「%s」ボタンをクリックして、色に関するガイドラインをお読みください。"
 
 #: admin~admin.project.list.column.authorized.groups.label
 msgctxt "admin~admin.project.list.column.authorized.groups.label"
@@ -1258,7 +1274,7 @@ msgstr "‎はい‎"
 #: admin~admin.project.list.column.inspection.file.time.label
 msgctxt "admin~admin.project.list.column.inspection.file.time.label"
 msgid "Inspection time"
-msgstr ""
+msgstr "検査時間"
 
 #: admin~admin.project.list.column.invalid.layers.count.error.label
 msgctxt "admin~admin.project.list.column.invalid.layers.count.error.label"
@@ -1267,6 +1283,9 @@ msgid ""
 "* For file based layers, the path must be accessible. \n"
 "* For PostgreSQL layers, the Lizmap server must be able to connect to the database server."
 msgstr ""
+"QGIS は一部のレイヤーを読み取れません。サーバーがレイヤー データにアクセスできることを確認してください。 \n"
+"* ファイルベースのレイヤーの場合、パスにアクセスできる必要があります。 \n"
+"* PostgreSQL レイヤーの場合、 Lizmap サーバーがデータベース サーバーに接続できる必要があります。"
 
 #: admin~admin.project.list.column.invalid.layers.count.label
 msgctxt "admin~admin.project.list.column.invalid.layers.count.label"
@@ -1288,12 +1307,12 @@ msgstr "‎このプロジェクト‎には膨大な数のレイヤがありま
 #: admin~admin.project.list.column.layers.count.label
 msgctxt "admin~admin.project.list.column.layers.count.label"
 msgid "Layers/Groups"
-msgstr ""
+msgstr "レイヤー/グループ"
 
 #: admin~admin.project.list.column.layers.count.label.longer
 msgctxt "admin~admin.project.list.column.layers.count.label.longer"
 msgid "Layer and group count"
-msgstr ""
+msgstr "レイヤーとグループの数"
 
 #: admin~admin.project.list.column.layers.count.warning.label
 msgctxt "admin~admin.project.list.column.layers.count.warning.label"
@@ -1313,12 +1332,12 @@ msgstr "Lizmap プラグイン"
 #: admin~admin.project.list.column.lizmap.warnings.count.label
 msgctxt "admin~admin.project.list.column.lizmap.warnings.count.label"
 msgid "Warnings"
-msgstr ""
+msgstr "警告"
 
 #: admin~admin.project.list.column.lizmap.warnings.explanations.label
 msgctxt "admin~admin.project.list.column.lizmap.warnings.explanations.label"
 msgid "Check your Lizmap plugin in QGIS Desktop to fix these warnings"
-msgstr ""
+msgstr "これらの警告を修正するには、 QGIS デスクトップの Lizmap プラグインを確認してください。"
 
 #: admin~admin.project.list.column.loading.time.error.label
 msgctxt "admin~admin.project.list.column.loading.time.error.label"
@@ -1335,7 +1354,7 @@ msgstr "‎読込時間 (秒)‎"
 #: admin~admin.project.list.column.loading.time.label.alt
 msgctxt "admin~admin.project.list.column.loading.time.label.alt"
 msgid "Loading time"
-msgstr ""
+msgstr "ロード時間"
 
 #: admin~admin.project.list.column.loading.time.warning.label
 msgctxt "admin~admin.project.list.column.loading.time.warning.label"
@@ -1367,7 +1386,7 @@ msgstr "プロジェクト‎のメモリ使用量は少し高くなっていま
 #: admin~admin.project.list.column.path.label
 msgctxt "admin~admin.project.list.column.path.label"
 msgid "Path"
-msgstr ""
+msgstr "パス"
 
 #: admin~admin.project.list.column.project.abstract.label
 msgctxt "admin~admin.project.list.column.project.abstract.label"
@@ -1377,7 +1396,7 @@ msgstr "‎要約‎"
 #: admin~admin.project.list.column.project.acl
 msgctxt "admin~admin.project.list.column.project.acl"
 msgid "The project is not accessible because of some group restrictions."
-msgstr ""
+msgstr "グループ制限のため、プロジェクトにアクセスできません。"
 
 #: admin~admin.project.list.column.project.file.time.label
 msgctxt "admin~admin.project.list.column.project.file.time.label"
@@ -1406,6 +1425,8 @@ msgid ""
 "old Lizmap plugin version. You should upgrade your plugin in your QGIS "
 "plugin manager."
 msgstr ""
+"この QGIS プロジェクトは最近 QGIS デスクトップで更新されましたが、 Lizmap プラグインのバージョンが古すぎます。 QGIS プラグイン"
+" マネージャーでプラグインをアップグレードする必要があります。"
 
 #: admin~admin.project.list.column.qgis.desktop.recent.version.label.html
 msgctxt ""
@@ -1416,6 +1437,9 @@ msgid ""
 "<strong>latest version available</strong> in your QGIS plugin manager. It "
 "must be at least <strong>%s</strong>."
 msgstr ""
+"QGIS プロジェクトは最近 QGIS デスクトップで更新されましたが、 Lizmap プラグインのバージョンが古すぎます。 "
+"<strong>常に</strong> <strong>利用可能な最新バージョン</strong> を QGIS プラグイン "
+"マネージャーにインストールしてください。少なくとも <strong>%s</strong>である必要があります。"
 
 #: admin~admin.project.list.column.qgis.desktop.version.above.server
 msgctxt "admin~admin.project.list.column.qgis.desktop.version.above.server"
@@ -1442,7 +1466,7 @@ msgstr "リポジトリ"
 #: admin~admin.project.list.column.show.line.hidden.columns
 msgctxt "admin~admin.project.list.column.show.line.hidden.columns"
 msgid "Show/Hide the hidden columns"
-msgstr ""
+msgstr "非表示の列の表示/非表示"
 
 #: admin~admin.project.list.column.target.lizmap.version.label
 msgctxt "admin~admin.project.list.column.target.lizmap.version.label"
@@ -1460,6 +1484,7 @@ msgid ""
 "This project can not be displayed in the landing page. Open the project in "
 "QGIS desktop with an updated version of the plugin"
 msgstr ""
+"このプロジェクトはランディング ページに表示できません。プラグインの更新されたバージョンを使用して、 QGIS デスクトップでプロジェクトを開きます"
 
 #: admin~admin.project.list.column.update.soon.in.qgis.desktop
 msgctxt "admin~admin.project.list.column.update.soon.in.qgis.desktop"
@@ -1468,12 +1493,15 @@ msgid ""
 "because it has been designed for a too old version of Lizmap Web Client. "
 "Open the project in QGIS desktop with an updated version of the plugin"
 msgstr ""
+"Lizmap Web クライアントの次のバージョンでは、このプロジェクトは Lizmap Web "
+"クライアントのバージョンが古すぎるように設計されているため、表示されません。プラグインの更新されたバージョンを使用して、 QGIS "
+"デスクトップでプロジェクトを開きます"
 
 #: admin~admin.project.list.no.hidden.column.content
 msgctxt "admin~admin.project.list.no.hidden.column.content"
 msgid ""
 "No extra content for this project in the following hidden table columns"
-msgstr ""
+msgstr "次の非表示のテーブル列には、このプロジェクトの追加コンテンツはありません"
 
 #: admin~admin.project.modal.button.close
 msgctxt "admin~admin.project.modal.button.close"
@@ -1490,24 +1518,24 @@ msgctxt "admin~admin.project.rules.list.blocking.description"
 msgid ""
 "Some projects are not visible anymore without any updates from the GIS "
 "administrator."
-msgstr ""
+msgstr "一部のプロジェクトは、GIS 管理者による更新がなければ表示されなくなります。"
 
 #: admin~admin.project.rules.list.blocking.html
 msgctxt "admin~admin.project.rules.list.blocking.html"
 msgid "<strong>Blocking</strong>, these projects are not visible anymore :"
-msgstr ""
+msgstr "<strong>ブロッキング</strong>、これらのプロジェクトはもう表示されません:"
 
 #: admin~admin.project.rules.list.blocking.target.html
 msgctxt "admin~admin.project.rules.list.blocking.target.html"
 msgid ""
 "The project is designed for a Lizmap Web Client version equal or less than "
 "<strong>%s</strong>."
-msgstr ""
+msgstr "プロジェクトは、 <strong>%s</strong>以下の Lizmap Web クライアント バージョン用に設計されています。"
 
 #: admin~admin.project.rules.list.custom.projection
 msgctxt "admin~admin.project.rules.list.custom.projection"
 msgid "The project is using a <strong>user-defined</strong> projection."
-msgstr ""
+msgstr "プロジェクトは、 <strong>ユーザー定義の</strong> プロジェクションを使用しています。"
 
 #: admin~admin.project.rules.list.description.html
 msgctxt "admin~admin.project.rules.list.description.html"
@@ -1516,28 +1544,30 @@ msgid ""
 "Server version <strong>%s</strong>, there are some rules about the table "
 "above :"
 msgstr ""
+"現在の Lizmap Web クライアント バージョン <strong>%s</strong> および QGIS サーバー バージョン "
+"<strong>%s</strong>を考慮すると、上記の表にはいくつかのルールがあります。"
 
 #: admin~admin.project.rules.list.error.loading.html
 msgctxt "admin~admin.project.rules.list.error.loading.html"
 msgid "The project takes longer than <strong>%s</strong> seconds to load."
-msgstr ""
+msgstr "プロジェクトの読み込みには、 <strong>%s</strong> 秒以上かかります。"
 
 #: admin~admin.project.rules.list.error.memory.html
 msgctxt "admin~admin.project.rules.list.error.memory.html"
 msgid ""
 "The project takes more than <strong>%s</strong> Mo of the server memory to "
 "load."
-msgstr ""
+msgstr "プロジェクトをロードするには、 <strong>%s</strong> Mo を超えるサーバー メモリが必要です。"
 
 #: admin~admin.project.rules.list.important.count.layers.html
 msgctxt "admin~admin.project.rules.list.important.count.layers.html"
 msgid "The count is greater or equal to <strong>%s</strong> layers/groups."
-msgstr ""
+msgstr "数は <strong>%s</strong> レイヤー/グループ以上です。"
 
 #: admin~admin.project.rules.list.introduction
 msgctxt "admin~admin.project.rules.list.introduction"
 msgid "Explanation about colours used in the table above"
-msgstr ""
+msgstr "上の表で使用されている色の説明"
 
 #: admin~admin.project.rules.list.invalid.datasource.html
 msgctxt "admin~admin.project.rules.list.invalid.datasource.html"
@@ -1545,13 +1575,14 @@ msgid ""
 "The project has some <strong>invalid layer datasource</strong> when QGIS "
 "server loaded the project."
 msgstr ""
+"QGIS サーバーがプロジェクトをロードしたときに、プロジェクトには <strong>無効なレイヤー データソース</strong> があります。"
 
 #: admin~admin.project.rules.list.plugin.warnings.html
 msgctxt "admin~admin.project.rules.list.plugin.warnings.html"
 msgid ""
 "The project has <strong>at least one</strong> warning in the QGIS Desktop "
 "plugin"
-msgstr ""
+msgstr "プロジェクトには、QGIS Desktop プラグインで <strong>少なくとも1件</strong> の警告があります"
 
 #: admin~admin.project.rules.list.qgis.version.error.html
 msgctxt "admin~admin.project.rules.list.qgis.version.error.html"
@@ -1559,6 +1590,8 @@ msgid ""
 "The desktop version <strong>is above</strong> QGIS server. Current value "
 "greater or equal than <strong>%s</strong>."
 msgstr ""
+"デスクトップ バージョン <strong>は、</strong> QGIS サーバーの上にあります。現在の値は "
+"<strong>%s</strong>以上です。"
 
 #: admin~admin.project.rules.list.qgis.version.warning.html
 msgctxt "admin~admin.project.rules.list.qgis.version.warning.html"
@@ -1566,35 +1599,36 @@ msgid ""
 "The project version is too old compared to the current QGIS Server version. "
 "Current value less or equal to <strong>%s</strong>."
 msgstr ""
+"プロジェクトのバージョンは、現在の QGIS サーバーのバージョンと比較して古すぎます。現在の値は <strong>%s</strong>以下です。"
 
 #: admin~admin.project.rules.list.target.version.html
 msgctxt "admin~admin.project.rules.list.target.version.html"
 msgid "The project is designed for Lizmap Web Client <strong>%s</strong>."
-msgstr ""
+msgstr "このプロジェクトは、 Lizmap Web クライアント <strong>%s</strong>用に設計されています。"
 
 #: admin~admin.project.rules.list.very.important.count.layers.html
 msgctxt "admin~admin.project.rules.list.very.important.count.layers.html"
 msgid "The count is greater or equal to <strong>%s</strong> layers/groups."
-msgstr ""
+msgstr "数は <strong>%s</strong> レイヤー/グループ以上です。"
 
 #: admin~admin.project.rules.list.warning.loading.html
 msgctxt "admin~admin.project.rules.list.warning.loading.html"
 msgid "The project takes longer than <strong>%s</strong> seconds to load."
-msgstr ""
+msgstr "プロジェクトの読み込みには、 <strong>%s</strong> 秒以上かかります。"
 
 #: admin~admin.project.rules.list.warning.memory.html
 msgctxt "admin~admin.project.rules.list.warning.memory.html"
 msgid ""
 "The project takes more than <strong>%s</strong> Mo of the server memory to "
 "load."
-msgstr ""
+msgstr "プロジェクトをロードするには、 <strong>%s</strong> Mo を超えるサーバー メモリが必要です。"
 
 #: admin~admin.project.rules.list.warnings.html
 msgctxt "admin~admin.project.rules.list.warnings.html"
 msgid ""
 "<strong>Warnings</strong>, projects are still visible, but you should have a"
 " look to these projects :"
-msgstr ""
+msgstr "<strong>警告</strong>、プロジェクトはまだ表示されていますが、次のプロジェクトを確認する必要があります。"
 
 #: admin~admin.server.information.error
 msgctxt "admin~admin.server.information.error"
@@ -1611,7 +1645,7 @@ msgctxt "admin~admin.server.information.installation.not.complete.html"
 msgid ""
 "Your installation is not complete. Did you run "
 "<code>lizmap/install/installer.php</code> ?"
-msgstr ""
+msgstr "インストールが完了していません。 <code>lizmap/install/installer.php</code> を実行しましたか?"
 
 #: admin~admin.server.information.lizmap.info
 msgctxt "admin~admin.server.information.lizmap.info"
@@ -1621,7 +1655,7 @@ msgstr "‎情報‎"
 #: admin~admin.server.information.lizmap.info.date
 msgctxt "admin~admin.server.information.lizmap.info.date"
 msgid "Date of release"
-msgstr ""
+msgstr "発売日"
 
 #: admin~admin.server.information.lizmap.info.version
 msgctxt "admin~admin.server.information.lizmap.info.version"
@@ -1641,7 +1675,7 @@ msgstr "QGISデスクトッププラグインのURL"
 #: admin~admin.server.information.module
 msgctxt "admin~admin.server.information.module"
 msgid "Module"
-msgstr ""
+msgstr "モジュール"
 
 #: admin~admin.server.information.module.version
 msgctxt "admin~admin.server.information.module.version"
@@ -1651,17 +1685,17 @@ msgstr "‎バージョン‎"
 #: admin~admin.server.information.modules
 msgctxt "admin~admin.server.information.modules"
 msgid "Modules"
-msgstr ""
+msgstr "モジュール"
 
 #: admin~admin.server.information.no.module
 msgctxt "admin~admin.server.information.no.module"
 msgid "No module installed"
-msgstr ""
+msgstr "モジュールがインストールされていません"
 
 #: admin~admin.server.information.plugin.update
 msgctxt "admin~admin.server.information.plugin.update"
 msgid "The plugin must be updated."
-msgstr ""
+msgstr "プラグインを更新する必要があります。"
 
 #: admin~admin.server.information.qgis.action
 msgctxt "admin~admin.server.information.qgis.action"
@@ -1679,7 +1713,7 @@ msgstr "‎QGIS Serverのインストール(バージョン、プラグインな
 msgctxt ""
 "admin~admin.server.information.qgis.error.fetching.information.description"
 msgid "You must check that the following steps are done :"
-msgstr ""
+msgstr "次の手順が完了していることを確認する必要があります。"
 
 #: admin~admin.server.information.qgis.error.fetching.information.detail.HTTP_ERROR
 msgctxt ""
@@ -1701,6 +1735,8 @@ msgid ""
 "plugin</strong> described in the documentation link below is correctly set "
 "in your configuration"
 msgstr ""
+"以下のドキュメント リンクに記載されている <strong>Lizmap サーバー プラグイン</strong> に関する "
+"<strong>環境変数</strong> が構成で正しく設定されている"
 
 #: admin~admin.server.information.qgis.error.fetching.information.help
 msgctxt "admin~admin.server.information.qgis.error.fetching.information.help"
@@ -1709,6 +1745,8 @@ msgid ""
 "the Lizmap server plugin (at QGIS server startup and when loading this "
 "webpage). You might need to increase debug level."
 msgstr ""
+"QGIS サーバー <strong>logs</strong> には、 Lizmap サーバー プラグインに関する警告は含まれていません ( QGIS "
+"サーバーの起動時およびこの Web ページの読み込み時)。デバッグ レベルを上げる必要がある場合があります。"
 
 #: admin~admin.server.information.qgis.error.fetching.information.lizmap.logs.html
 msgctxt ""
@@ -1717,6 +1755,7 @@ msgid ""
 "Your Lizmap Web Client <strong>logs</strong> does not contain any warnings "
 "about reaching QGIS server"
 msgstr ""
+"Lizmap Web Client の<strong>ログ</strong>には、QGIS Server への接続に関する警告が含まれていません"
 
 #: admin~admin.server.information.qgis.error.fetching.information.plugin.version.html
 msgctxt ""
@@ -1725,6 +1764,8 @@ msgid ""
 "The <strong>Lizmap QGIS server plugin</strong> is installed on the server "
 "with a version above or equal to <strong>%s</strong>"
 msgstr ""
+"<strong>Lizmap QGIS サーバー プラグイン</strong> は、 "
+"<strong>%s</strong>以上のバージョンのサーバーにインストールされています。"
 
 #: admin~admin.server.information.qgis.error.fetching.information.qgis.lizmap.html
 msgctxt ""
@@ -1733,6 +1774,8 @@ msgid ""
 "The URL to reach the Lizmap API on QGIS Server is <strong>correct</strong> "
 "in your administration panel, if you use Py-QGIS-Server"
 msgstr ""
+"Py-QGIS-Server を使用している場合、 QGIS サーバー上の Lizmap API にアクセスするための URL は、管理パネルの "
+"<strong>correct</strong> です。"
 
 #: admin~admin.server.information.qgis.error.fetching.information.qgis.url.html
 msgctxt ""
@@ -1740,13 +1783,13 @@ msgctxt ""
 msgid ""
 "The URL to reach QGIS server is <strong>correct</strong> in your "
 "administration panel"
-msgstr ""
+msgstr "管理パネルで QGIS Server にアクセスする URL は<strong>正しい</strong>です"
 
 #: admin~admin.server.information.qgis.error.fetching.information.qgis.version.html
 msgctxt ""
 "admin~admin.server.information.qgis.error.fetching.information.qgis.version.html"
 msgid "<strong>QGIS Server</strong> is above or equal to <strong>%s</strong>"
-msgstr ""
+msgstr "<strong>QGIS Server</strong> は <strong>%s</strong> 以上です"
 
 #: admin~admin.server.information.qgis.label
 msgctxt "admin~admin.server.information.qgis.label"
@@ -1771,7 +1814,7 @@ msgstr "プラグイン"
 #: admin~admin.server.information.qgis.plugin.help
 msgctxt "admin~admin.server.information.qgis.plugin.help"
 msgid "Help"
-msgstr ""
+msgstr "ヘルプ"
 
 #: admin~admin.server.information.qgis.plugin.version
 msgctxt "admin~admin.server.information.qgis.plugin.version"
@@ -1795,6 +1838,15 @@ msgid ""
 "requests given in Lizmap configuration is not correct."
 msgstr "‎QGISサーバーが正しくインストールされていない、またはLizmapの設定で与えられたOGC要求のURLが正しくありません。‎"
 
+#: admin~admin.server.information.qgis.test.http.error
+msgctxt "admin~admin.server.information.qgis.test.http.error"
+msgid ""
+"QGIS server is currently unreachable. Check that it is running correctly. "
+"This may also be caused by a network configuration issue."
+msgstr ""
+"QGIS サーバーは現在アクセスできません。正しく動作していることを確認してください。 This may also be caused by a "
+"network configuration issue."
+
 #: admin~admin.server.information.qgis.test.ok
 msgctxt "admin~admin.server.information.qgis.test.ok"
 msgid ""
@@ -1809,6 +1861,8 @@ msgid ""
 "installed and configured correctly. Your QGIS server couldn't be reached "
 "correctly with the given URL \"%s\"."
 msgstr ""
+"QGIS Server 最小バージョン %s と Lizmap QGIS Server プラグイン最小バージョン %s "
+"がインストールされ、正しく設定されている必要があります。指定された URL \"%s\" では QGIS Server に正しく接続できませんでした。"
 
 #: admin~admin.server.information.qgis.update
 msgctxt "admin~admin.server.information.qgis.update"
@@ -1825,7 +1879,7 @@ msgstr "Number"
 #: admin~admin.server.information.qgis.wrapper
 msgctxt "admin~admin.server.information.qgis.wrapper"
 msgid "QJazz or Py-QGIS-Server"
-msgstr ""
+msgstr "QJazz または Py-QGIS-Server"
 
 #: admin~admin.server.information.qgis.wrapper.force.html
 msgctxt "admin~admin.server.information.qgis.wrapper.force.html"
@@ -1836,16 +1890,20 @@ msgid ""
 "original file <code>lizmap/var/config/localconfig.ini.php.dist</code> about "
 "the wrapper."
 msgstr ""
+"このインストールでは、FCGI を使用した QGIS は許可されません。Py-QGIS-Server または QJazz を使用する必要があります。 "
+"QGIS ラッパーに関するこのチェックは、ラッパーに関する元のファイル "
+"<code>lizmap/var/config/localconfig.ini.php.dist</code> に続く "
+"<strong>your</strong> <code>localconfig.ini.php</code> で無効にすることができます。"
 
 #: admin~admin.server.information.qgis.wrapper.not.installed
 msgctxt "admin~admin.server.information.qgis.wrapper.not.installed"
 msgid "Not installed"
-msgstr ""
+msgstr "インストールされていません"
 
 #: admin~admin.theme.button.remove.logo.confirm.label
 msgctxt "admin~admin.theme.button.remove.logo.confirm.label"
 msgid "Remove this image (and use the default one)?"
-msgstr ""
+msgstr "このイメージを削除しますか (そしてデフォルトのイメージを使用しますか)?"
 
 #: admin~admin.theme.button.remove.logo.label
 msgctxt "admin~admin.theme.button.remove.logo.label"
@@ -2010,7 +2068,7 @@ msgstr "編集ツールを使用する‎"
 #: admin~jacl2.lizmap.tools.layer.export
 msgctxt "admin~jacl2.lizmap.tools.layer.export"
 msgid "Allow export of vector layers"
-msgstr ""
+msgstr "ベクターレイヤーのエクスポートを許可する"
 
 #: admin~jacl2.lizmap.tools.loginFilteredLayers.override
 msgctxt "admin~jacl2.lizmap.tools.loginFilteredLayers.override"
@@ -2048,6 +2106,18 @@ msgid ""
 "Someone has requested a Lizmap account to be able to access the maps, with "
 "the login %s and the e-mail %s."
 msgstr "‎誰かがログインでマップにアクセスできるようにLizmapアカウントを要求しました‎%s‎およびメール‎%s."
+
+#: admin~user.email.admin.newsamlaccount.body
+msgctxt "admin~user.email.admin.newsamlaccount.body"
+msgid ""
+"A new user has been authenticated with SAML and his account has been "
+"created, with the login %s and the e-mail %s."
+msgstr "新しいユーザーが SAML で認証され、ログイン名 %s と電子メール %sのアカウントが作成されました。"
+
+#: admin~user.email.admin.newsamlaccount.subject
+msgctxt "admin~user.email.admin.newsamlaccount.subject"
+msgid "Lizmap - A new account has been created automatically"
+msgstr "Lizmap - 新しいアカウントが自動的に作成されました"
 
 #: admin~user.email.admin.subject
 msgctxt "admin~user.email.admin.subject"

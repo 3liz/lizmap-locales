@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Lizmap Web Client 3.9 admin\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-24 13:52++0000\n"
+"POT-Creation-Date: 2026-12-16 16:17++0000\n"
 "PO-Revision-Date: 2025-01-24 10:32+0000\n"
 "Last-Translator: Ulisse Cavallini <github@cavallini.anonaddy.com>, 2026\n"
 "Language-Team: Italian (https://app.transifex.com/3liz-1/teams/62012/it/)\n"
@@ -120,8 +120,8 @@ msgstr "Configurazione Lizmap"
 
 #: admin~admin.configuration.repository.label
 msgctxt "admin~admin.configuration.repository.label"
-msgid "Repository"
-msgstr "Repository"
+msgid "Repositories"
+msgstr ""
 
 #: admin~admin.configuration.services.adminContactEmail.label
 msgctxt "admin~admin.configuration.services.adminContactEmail.label"
@@ -1953,6 +1953,16 @@ msgstr ""
 "QGIS Server non è installato correttamente sul tuo server, o l'URL per le "
 "richieste OGC configurato in Lizmap non è corretto."
 
+#: admin~admin.server.information.qgis.test.http.error
+msgctxt "admin~admin.server.information.qgis.test.http.error"
+msgid ""
+"QGIS server is currently unreachable. Check that it is running correctly. "
+"This may also be caused by a network configuration issue."
+msgstr ""
+"QGIS Server non è al momento raggiungibile. Verifica che sia in esecuzione e"
+" funzioni correttamente. Il problema potrebbe anche essere dovuto ad un "
+"errore nella configurazione di rete."
+
 #: admin~admin.server.information.qgis.test.ok
 msgctxt "admin~admin.server.information.qgis.test.ok"
 msgid ""
@@ -2222,6 +2232,20 @@ msgid ""
 msgstr ""
 "Qualcuno ha richiesto un account Lizmap per accedere alle mappe, con login "
 "%s ed e-mail %s."
+
+#: admin~user.email.admin.newsamlaccount.body
+msgctxt "admin~user.email.admin.newsamlaccount.body"
+msgid ""
+"A new user has been authenticated with SAML and his account has been "
+"created, with the login %s and the e-mail %s."
+msgstr ""
+"Un nuovo utente è stato autenticato tramite SAML ed è stato creato il suo "
+"account, con login %s ed e-mail %s %s."
+
+#: admin~user.email.admin.newsamlaccount.subject
+msgctxt "admin~user.email.admin.newsamlaccount.subject"
+msgid "Lizmap - A new account has been created automatically"
+msgstr "Lizmap - È stato creato automaticamente un nuovo account"
 
 #: admin~user.email.admin.subject
 msgctxt "admin~user.email.admin.subject"
