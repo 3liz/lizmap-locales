@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Lizmap Web Client 3.10 view\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-26 18:53++0000\n"
+"POT-Creation-Date: 2026-12-16 16:16++0000\n"
 "PO-Revision-Date: 2025-06-25 09:34+0000\n"
 "Last-Translator: 山本　竜三 <ryu@yamakun.net>, 2026\n"
 "Language-Team: Japanese (https://app.transifex.com/3liz-1/teams/62012/ja/)\n"
@@ -122,27 +122,27 @@ msgstr "地図が表示されません。 サーバー情報パネルをご確�
 #: view~default.service.access.denied
 msgctxt "view~default.service.access.denied"
 msgid "Access denied to the service."
-msgstr ""
+msgstr "サービスへのアクセスが拒否されました。"
 
 #: view~default.service.access.forbidden
 msgctxt "view~default.service.access.forbidden"
 msgid "Access forbidden to the service."
-msgstr ""
+msgstr "サービスへのアクセスが禁止されています。"
 
 #: view~default.service.access.unauthorized
 msgctxt "view~default.service.access.unauthorized"
 msgid "Access needs a valid authentication credentials"
-msgstr ""
+msgstr "アクセスには有効な認証資格情報が必要です"
 
 #: view~default.service.access.wrong_credentials.detail
 msgctxt "view~default.service.access.wrong_credentials.detail"
 msgid "The given login and password are incorrect. Cannot authenticate."
-msgstr ""
+msgstr "指定されたログイン名とパスワードが正しくありません。認証できません。"
 
 #: view~default.service.access.wrong_credentials.title
 msgctxt "view~default.service.access.wrong_credentials.title"
 msgid "Wrong credentials"
-msgstr ""
+msgstr "間違った認証情報"
 
 #: view~dictionnary.action.choose
 msgctxt "view~dictionnary.action.choose"
@@ -274,13 +274,13 @@ msgctxt "view~dictionnary.attributeLayers.msg.layer.not.visible"
 msgid ""
 "The layer is not visible. Please zoom to a scale in which the features are "
 "visible."
-msgstr ""
+msgstr "レイヤーは表示されません。特徴が見える縮尺にズームしてください。"
 
 #: view~dictionnary.attributeLayers.toolbar.btn.data.createChildFeature.no.actived
 msgctxt ""
 "view~dictionnary.attributeLayers.toolbar.btn.data.createChildFeature.no.actived"
 msgid "An activated line is needed."
-msgstr ""
+msgstr "アクティブな回線が必要です。"
 
 #: view~dictionnary.attributeLayers.toolbar.btn.data.createChildFeature.title
 msgctxt ""
@@ -318,7 +318,7 @@ msgstr "‎選択した地物にリンクする‎"
 msgctxt ""
 "view~dictionnary.attributeLayers.toolbar.btn.data.moveselectedtotop.title"
 msgid "Display selection only"
-msgstr ""
+msgstr "表示選択のみ"
 
 #: view~dictionnary.attributeLayers.toolbar.btn.data.refresh.title
 msgctxt "view~dictionnary.attributeLayers.toolbar.btn.data.refresh.title"
@@ -343,13 +343,13 @@ msgstr "詳細"
 #: view~dictionnary.attributeLayers.toolbar.btn.filterByExtent.title
 msgctxt "view~dictionnary.attributeLayers.toolbar.btn.filterByExtent.title"
 msgid "Filter the table with the features in the current map extent"
-msgstr ""
+msgstr "現在のマップ範囲内のフィーチャを含むテーブルをフィルターします。"
 
 #: view~dictionnary.attributeLayers.toolbar.btn.fit.filtered.extent.title
 msgctxt ""
 "view~dictionnary.attributeLayers.toolbar.btn.fit.filtered.extent.title"
 msgid "Zoom to filtered features extent"
-msgstr ""
+msgstr "フィルタリングされたフィーチャの範囲にズームする"
 
 #: view~dictionnary.attributeLayers.toolbar.btn.select.searched.title
 msgctxt "view~dictionnary.attributeLayers.toolbar.btn.select.searched.title"
@@ -361,7 +361,7 @@ msgctxt "view~dictionnary.attributeLayers.toolbar.btn.select.searched.warn"
 msgid ""
 "You are about to select more than 1000 features. This may take a few seconds"
 " to process. Are you sure you want to proceed?"
-msgstr ""
+msgstr "1000 を超えるフィーチャを選択しようとしています。この処理には数秒かかる場合があります。続行してもよろしいですか?"
 
 #: view~dictionnary.attributeLayers.toolbar.btn.toggle.children.title
 msgctxt "view~dictionnary.attributeLayers.toolbar.btn.toggle.children.title"
@@ -378,19 +378,19 @@ msgctxt "view~dictionnary.attributeLayers.toolbar.input.search.disabled.help"
 msgid ""
 "The search in all the columns is not available for this layer, which has too"
 " many features. Use the search builder instead."
-msgstr ""
+msgstr "このレイヤーでは機能が多すぎるため、すべての列の検索は利用できません。代わりに検索ビルダーを使用してください。"
 
 #: view~dictionnary.attributeLayers.toolbar.input.search.help
 msgctxt "view~dictionnary.attributeLayers.toolbar.input.search.help"
 msgid "Search in all the columns"
-msgstr ""
+msgstr "すべての列を検索する"
 
 #: view~dictionnary.attributeLayers.toolbar.input.search.skipped.help
 msgctxt "view~dictionnary.attributeLayers.toolbar.input.search.skipped.help"
 msgid ""
 "Too many values match the search, type more characters to search in these "
 "columns:"
-msgstr ""
+msgstr "検索に一致する値が多すぎます。次の列に検索する文字をさらに入力してください:"
 
 #: view~dictionnary.attributeLayers.toolbar.input.search.title
 msgctxt "view~dictionnary.attributeLayers.toolbar.input.search.title"
@@ -478,14 +478,14 @@ msgstr "制約条件"
 #: view~dictionnary.digitizing.import.fetch.error
 msgctxt "view~dictionnary.digitizing.import.fetch.error"
 msgid "Error while fetching projection definition from epsg.io"
-msgstr ""
+msgstr "epsg.io から投影定義を取得中にエラーが発生しました"
 
 #: view~dictionnary.digitizing.import.metadata.error
 msgctxt "view~dictionnary.digitizing.import.metadata.error"
 msgid ""
 "No metadata found. Make sure the projection of the FlatGeobuf file is the "
 "same as the current project"
-msgstr ""
+msgstr "メタデータが見つかりません。 FlatGeobuf ファイルの投影が現在のプロジェクトと同じであることを確認してください"
 
 #: view~dictionnary.digitizing.toolbar.box
 msgctxt "view~dictionnary.digitizing.toolbar.box"
@@ -500,7 +500,7 @@ msgstr "‎円‎"
 #: view~dictionnary.digitizing.toolbar.color
 msgctxt "view~dictionnary.digitizing.toolbar.color"
 msgid "Pick drawing color"
-msgstr ""
+msgstr "描画色を選択してください"
 
 #: view~dictionnary.digitizing.toolbar.deactivate
 msgctxt "view~dictionnary.digitizing.toolbar.deactivate"
@@ -517,7 +517,7 @@ msgctxt "view~dictionnary.digitizing.toolbar.edit"
 msgid ""
 "Edit (hold \"Shift\" to select multiple features, hold \"Alt\" and click to "
 "delete a vertex)"
-msgstr ""
+msgstr "編集 (複数のフィーチャを選択するには「Shift」を押したまま、頂点を削除するには「Alt」を押しながらクリックします)"
 
 #: view~dictionnary.digitizing.toolbar.erase
 msgctxt "view~dictionnary.digitizing.toolbar.erase"
@@ -532,12 +532,12 @@ msgstr "‎すべての地物を削除する‎"
 #: view~dictionnary.digitizing.toolbar.freehand
 msgctxt "view~dictionnary.digitizing.toolbar.freehand"
 msgid "Freehand"
-msgstr ""
+msgstr "フリーハンド"
 
 #: view~dictionnary.digitizing.toolbar.import
 msgctxt "view~dictionnary.digitizing.toolbar.import"
 msgid "Import GeoJSON, GPX, KML, zipped Shapefile or FlatGeobuf"
-msgstr ""
+msgstr "GeoJSON、GPX、KML、圧縮された Shapefile または FlatGeobuf をインポートします"
 
 #: view~dictionnary.digitizing.toolbar.line
 msgctxt "view~dictionnary.digitizing.toolbar.line"
@@ -567,17 +567,17 @@ msgstr "ポリゴン"
 #: view~dictionnary.digitizing.toolbar.rotate
 msgctxt "view~dictionnary.digitizing.toolbar.rotate"
 msgid "Rotate the selected geometry"
-msgstr ""
+msgstr "選択したジオメトリを回転します"
 
 #: view~dictionnary.digitizing.toolbar.save
 msgctxt "view~dictionnary.digitizing.toolbar.save"
 msgid "Save drawing in the browser"
-msgstr ""
+msgstr "ブラウザに図面を保存する"
 
 #: view~dictionnary.digitizing.toolbar.save.remove
 msgctxt "view~dictionnary.digitizing.toolbar.save.remove"
 msgid "Remove drawing from the browser"
-msgstr ""
+msgstr "ブラウザから図面を削除する"
 
 #: view~dictionnary.digitizing.toolbar.save.state
 msgctxt "view~dictionnary.digitizing.toolbar.save.state"
@@ -587,12 +587,12 @@ msgstr "描画の変更はブラウザに保存されます"
 #: view~dictionnary.digitizing.toolbar.scaling
 msgctxt "view~dictionnary.digitizing.toolbar.scaling"
 msgid "Scale the selected geometry (hold \"Shift\" to lock proportions)"
-msgstr ""
+msgstr "選択したジオメトリをスケールします (比率をロックするには「Shift」を押したままにします)"
 
 #: view~dictionnary.digitizing.toolbar.split
 msgctxt "view~dictionnary.digitizing.toolbar.split"
 msgid "Split the geometry intersecting the drawing line"
-msgstr ""
+msgstr "描画線と交差するジオメトリを分割する"
 
 #: view~dictionnary.digitizing.toolbar.text
 msgctxt "view~dictionnary.digitizing.toolbar.text"
@@ -624,80 +624,80 @@ msgstr "サイズ"
 #: view~dictionnary.dxfexport.description
 msgctxt "view~dictionnary.dxfexport.description"
 msgid "Export the current map view as a DXF file."
-msgstr ""
+msgstr "現在のマップ ビューを DXF ファイルとしてエクスポートします。"
 
 #: view~dictionnary.dxfexport.error
 msgctxt "view~dictionnary.dxfexport.error"
 msgid "Error during DXF export. Please contact the system administrator."
-msgstr ""
+msgstr "DXF エクスポート中にエラーが発生しました。システム管理者にお問い合わせください。"
 
 #: view~dictionnary.dxfexport.error.notfound
 msgctxt "view~dictionnary.dxfexport.error.notfound"
 msgid "Export service not found. Please contact the system administrator."
-msgstr ""
+msgstr "エクスポート サービスが見つかりません。システム管理者にお問い合わせください。"
 
 #: view~dictionnary.dxfexport.error.server
 msgctxt "view~dictionnary.dxfexport.error.server"
 msgid ""
 "Server error during export. Please try again or contact the administrator."
-msgstr ""
+msgstr "エクスポート中にサーバーエラーが発生しました。もう一度試すか、管理者に問い合わせてください。"
 
 #: view~dictionnary.dxfexport.error.unavailable
 msgctxt "view~dictionnary.dxfexport.error.unavailable"
 msgid "Export service temporarily unavailable. Please try again later."
-msgstr ""
+msgstr "エクスポート サービスは一時的に利用できません。後でもう一度試してください。"
 
 #: view~dictionnary.dxfexport.force2d
 msgctxt "view~dictionnary.dxfexport.force2d"
 msgid "Force 2D (enables line widths)"
-msgstr ""
+msgstr "Force 2D (線幅を有効にする)"
 
 #: view~dictionnary.dxfexport.launch
 msgctxt "view~dictionnary.dxfexport.launch"
 msgid "Export to DXF"
-msgstr ""
+msgstr "DXF へのエクスポート"
 
 #: view~dictionnary.dxfexport.layers_count
 msgctxt "view~dictionnary.dxfexport.layers_count"
 msgid "layers will be exported"
-msgstr ""
+msgstr "レイヤーがエクスポートされます"
 
 #: view~dictionnary.dxfexport.layers_to_export
 msgctxt "view~dictionnary.dxfexport.layers_to_export"
 msgid "layers will be exported"
-msgstr ""
+msgstr "レイヤーがエクスポートされます"
 
 #: view~dictionnary.dxfexport.mode
 msgctxt "view~dictionnary.dxfexport.mode"
 msgid "Export mode"
-msgstr ""
+msgstr "エクスポートモード"
 
 #: view~dictionnary.dxfexport.mode.feature
 msgctxt "view~dictionnary.dxfexport.mode.feature"
 msgid "Feature symbology"
-msgstr ""
+msgstr "フィーチャのシンボル"
 
 #: view~dictionnary.dxfexport.mode.none
 msgctxt "view~dictionnary.dxfexport.mode.none"
 msgid "No symbology"
-msgstr ""
+msgstr "シンボルなし"
 
 #: view~dictionnary.dxfexport.mode.symbollayer
 msgctxt "view~dictionnary.dxfexport.mode.symbollayer"
 msgid "Symbol layer symbology"
-msgstr ""
+msgstr "シンボル レイヤーのシンボル"
 
 #: view~dictionnary.dxfexport.no_visible_layers
 msgctxt "view~dictionnary.dxfexport.no_visible_layers"
 msgid "No visible layers to export. Please enable at least one layer."
-msgstr ""
+msgstr "エクスポートする表示レイヤーがありません。少なくとも 1 つのレイヤーを有効にしてください。"
 
 #: view~dictionnary.dxfexport.no_wfs_layers
 msgctxt "view~dictionnary.dxfexport.no_wfs_layers"
 msgid ""
 "No WFS-enabled layers available for export. Only layers published as WFS can"
 " be exported to DXF."
-msgstr ""
+msgstr "エクスポートできる WFS 対応レイヤーがありません。 WFS として公開されたレイヤーのみを DXF にエクスポートできます。"
 
 #: view~dictionnary.dxfexport.scale
 msgctxt "view~dictionnary.dxfexport.scale"
@@ -707,32 +707,32 @@ msgstr "縮尺"
 #: view~dictionnary.dxfexport.scale.current
 msgctxt "view~dictionnary.dxfexport.scale.current"
 msgid "Current"
-msgstr ""
+msgstr "現在"
 
 #: view~dictionnary.dxfexport.started
 msgctxt "view~dictionnary.dxfexport.started"
 msgid "DXF export started, please wait…"
-msgstr ""
+msgstr "DXF エクスポートが開始されました。お待ちください…"
 
 #: view~dictionnary.dxfexport.success
 msgctxt "view~dictionnary.dxfexport.success"
 msgid "DXF export completed successfully."
-msgstr ""
+msgstr "DXF エクスポートが正常に完了しました。"
 
 #: view~dictionnary.dxfexport.use_mtext
 msgctxt "view~dictionnary.dxfexport.use_mtext"
 msgid "Use MTEXT for labels"
-msgstr ""
+msgstr "ラベルにマルチテキストを使用する"
 
 #: view~dictionnary.dxfexport.use_title_as_layername
 msgctxt "view~dictionnary.dxfexport.use_title_as_layername"
 msgid "Use layer titles as DXF layer names"
-msgstr ""
+msgstr "レイヤータイトルをDXFレイヤー名として使用する"
 
 #: view~dictionnary.dxfexport.wfs_requirement
 msgctxt "view~dictionnary.dxfexport.wfs_requirement"
 msgid "Note: Only layers published as WFS can be exported to DXF."
-msgstr ""
+msgstr "注: WFS として公開されたレイヤーのみが DXF にエクスポートできます。"
 
 #: view~dictionnary.edition.confirm.cancel
 msgctxt "view~dictionnary.edition.confirm.cancel"
@@ -754,6 +754,10 @@ msgid ""
 "\n"
 "Do you wish to continue?"
 msgstr ""
+"現在編集されているオブジェクトの新しい子オブジェクトを作成しようとしています。 \n"
+"変更をすでに保存していることを確認してください。\n"
+"\n"
+"続行しますか?"
 
 #: view~dictionnary.edition.confirm.paste
 msgctxt "view~dictionnary.edition.confirm.paste"
@@ -772,12 +776,18 @@ msgid ""
 "\n"
 "will also be deleted"
 msgstr ""
+"選択したフィーチャを削除してもよろしいですか? \n"
+"\n"
+"次のレイヤーの関連リンク:\n"
+" %s \n"
+"\n"
+"も削除されます"
 
 #: view~dictionnary.edition.confirm.pivot.unlink
 msgctxt "view~dictionnary.edition.confirm.pivot.unlink"
 msgid ""
 "Are you sure you want to unlink the selected feature from the \"%l\" layer?"
-msgstr ""
+msgstr "選択したフィーチャを「%l」レイヤーからリンク解除してもよろしいですか?"
 
 #: view~dictionnary.edition.confirm.restart-drawing
 msgctxt "view~dictionnary.edition.confirm.restart-drawing"
@@ -811,22 +821,22 @@ msgstr "‎ジオメトリを描画する必要がある場合は、閉じるボ
 #: view~dictionnary.edition.geom.copyPaste
 msgctxt "view~dictionnary.edition.geom.copyPaste"
 msgid "Copy and paste an existing geometry"
-msgstr ""
+msgstr "既存のジオメトリをコピーして貼り付けます"
 
 #: view~dictionnary.edition.geom.copyPaste.copied
 msgctxt "view~dictionnary.edition.geom.copyPaste.copied"
 msgid "Geometry copied successfully"
-msgstr ""
+msgstr "ジオメトリが正常にコピーされました"
 
 #: view~dictionnary.edition.geom.copyPaste.digitizinLayerName
 msgctxt "view~dictionnary.edition.geom.copyPaste.digitizinLayerName"
 msgid "Drawings"
-msgstr ""
+msgstr "図面"
 
 #: view~dictionnary.edition.geom.copyPaste.noCompatibleFeatures
 msgctxt "view~dictionnary.edition.geom.copyPaste.noCompatibleFeatures"
 msgid "No compatible features found at this location"
-msgstr ""
+msgstr "この場所には互換性のある機能が見つかりません"
 
 #: view~dictionnary.edition.geom.copyPaste.noCopyableLayers
 msgctxt "view~dictionnary.edition.geom.copyPaste.noCopyableLayers"
@@ -834,11 +844,13 @@ msgid ""
 "No copyable digitizing features or map layers found. Map layers must be "
 "visible, popup-enabled and published as WFS to copy their geometries."
 msgstr ""
+"コピー可能なデジタイズ フィーチャまたはマップ レイヤーが見つかりません。ジオメトリをコピーするには、マップ "
+"レイヤーが表示され、ポップアップが有効になっていて、WFS として公開されている必要があります。"
 
 #: view~dictionnary.edition.geom.copyPaste.queryError
 msgctxt "view~dictionnary.edition.geom.copyPaste.queryError"
 msgid "Error querying features"
-msgstr ""
+msgstr "フィーチャのクエリでエラーが発生しました"
 
 #: view~dictionnary.edition.geom.paste
 msgctxt "view~dictionnary.edition.geom.paste"
@@ -848,7 +860,7 @@ msgstr "ジオメトリを貼り付ける"
 #: view~dictionnary.edition.link.pivot.add
 msgctxt "view~dictionnary.edition.link.pivot.add"
 msgid "The new record will be linked to the feature ID \"%f\" of the \"%l\" layer"
-msgstr ""
+msgstr "新しいレコードは、「%l」レイヤーのフィーチャ ID「%f」にリンクされます。"
 
 #: view~dictionnary.edition.message.error.fetch.form
 msgctxt "view~dictionnary.edition.message.error.fetch.form"
@@ -901,12 +913,12 @@ msgctxt "view~dictionnary.edition.splitfeat.form.error"
 msgid ""
 "You should fill in the form correctly in order to create a new feature after"
 " splitting the geometry."
-msgstr ""
+msgstr "ジオメトリの分割後に新しいフィーチャを作成するには、フォームに正しく入力する必要があります。"
 
 #: view~dictionnary.edition.splitfeat.tech.error
 msgctxt "view~dictionnary.edition.splitfeat.tech.error"
 msgid "A technical error occurred. The split cannot be done."
-msgstr ""
+msgstr "技術的なエラーが発生しました。分割は出来ません。"
 
 #: view~dictionnary.edition.title
 msgctxt "view~dictionnary.edition.title"
@@ -958,17 +970,17 @@ msgctxt "view~dictionnary.featureButton.error"
 msgid ""
 "An error occurred while fetching the feature data. Please contact the system"
 " administrator."
-msgstr ""
+msgstr "フィーチャ データの取得中にエラーが発生しました。システム管理者にお問い合わせください。"
 
 #: view~dictionnary.featureButton.popup.label
 msgctxt "view~dictionnary.featureButton.popup.label"
 msgid "Details"
-msgstr ""
+msgstr "詳細"
 
 #: view~dictionnary.featuresTable.empty.message
 msgctxt "view~dictionnary.featuresTable.empty.message"
 msgid "This table is empty. There are no items to display."
-msgstr ""
+msgstr "このテーブルは空です。表示する項目はありません。"
 
 #: view~dictionnary.featuresTable.item.active.hover
 msgctxt "view~dictionnary.featuresTable.item.active.hover"
@@ -1084,12 +1096,12 @@ msgstr "中心"
 #: view~dictionnary.geolocate.toolbar.interval
 msgctxt "view~dictionnary.geolocate.toolbar.interval"
 msgid "Update interval"
-msgstr ""
+msgstr "更新間隔"
 
 #: view~dictionnary.geolocate.toolbar.rotate
 msgctxt "view~dictionnary.geolocate.toolbar.rotate"
 msgid "Rotate map"
-msgstr ""
+msgstr "マップを回転する"
 
 #: view~dictionnary.geolocate.toolbar.start
 msgctxt "view~dictionnary.geolocate.toolbar.start"
@@ -1139,7 +1151,7 @@ msgstr "調査"
 #: view~dictionnary.groupPopupByLayer.nav.back
 msgctxt "view~dictionnary.groupPopupByLayer.nav.back"
 msgid "Return to layers list"
-msgstr ""
+msgstr "レイヤーリストに戻る"
 
 #: view~dictionnary.groupPopupByLayer.nav.next
 msgctxt "view~dictionnary.groupPopupByLayer.nav.next"
@@ -1154,12 +1166,12 @@ msgstr "前の地物へ"
 #: view~dictionnary.groupPopupByLayer.title
 msgctxt "view~dictionnary.groupPopupByLayer.title"
 msgid "Features by layer"
-msgstr ""
+msgstr "レイヤー別の機能"
 
 #: view~dictionnary.layer.export.right.required
 msgctxt "view~dictionnary.layer.export.right.required"
 msgid "The right to export this layer is required."
-msgstr ""
+msgstr "このレイヤーをエクスポートする権限が必要です。"
 
 #: view~dictionnary.layer.export.started
 msgctxt "view~dictionnary.layer.export.started"
@@ -1311,6 +1323,21 @@ msgctxt "view~dictionnary.navbar.previous.hover"
 msgid "Previous"
 msgstr "前へ"
 
+#: view~dictionnary.navbar.rotatenorth.hover
+msgctxt "view~dictionnary.navbar.rotatenorth.hover"
+msgid "Reset rotation to north — long-press to lock"
+msgstr "回転を北にリセット — 長押ししてロックします"
+
+#: view~dictionnary.navbar.rotatenorth.locked
+msgctxt "view~dictionnary.navbar.rotatenorth.locked"
+msgid "Rotation locked to north. Long-press the needle again to unlock."
+msgstr "回転は北に固定されています。再度針を長押しするとロックが解除されます。"
+
+#: view~dictionnary.navbar.rotatenorth.unlocked
+msgctxt "view~dictionnary.navbar.rotatenorth.unlocked"
+msgid "Rotation unlocked."
+msgstr "回転ロックが解除されました。"
+
 #: view~dictionnary.navbar.slider.hover
 msgctxt "view~dictionnary.navbar.slider.hover"
 msgid "Slide to zoom in or out"
@@ -1344,72 +1371,72 @@ msgstr "概要の表示/非表示"
 #: view~dictionnary.panoramax.filter.account
 msgctxt "view~dictionnary.panoramax.filter.account"
 msgid "Account"
-msgstr ""
+msgstr "アカウント"
 
 #: view~dictionnary.panoramax.filter.account.placeholder
 msgctxt "view~dictionnary.panoramax.filter.account.placeholder"
 msgid "Search a username…"
-msgstr ""
+msgstr "ユーザー名を検索…"
 
 #: view~dictionnary.panoramax.filter.date.end
 msgctxt "view~dictionnary.panoramax.filter.date.end"
 msgid "End date"
-msgstr ""
+msgstr "終了日"
 
 #: view~dictionnary.panoramax.filter.date.start
 msgctxt "view~dictionnary.panoramax.filter.date.start"
 msgid "Start date"
-msgstr ""
+msgstr "開始日"
 
 #: view~dictionnary.panoramax.filter.type
 msgctxt "view~dictionnary.panoramax.filter.type"
 msgid "Picture type"
-msgstr ""
+msgstr "画像の種類"
 
 #: view~dictionnary.panoramax.filter.type.flat
 msgctxt "view~dictionnary.panoramax.filter.type.flat"
 msgid "Classic"
-msgstr ""
+msgstr "クラシック"
 
 #: view~dictionnary.panoramax.layer.style
 msgctxt "view~dictionnary.panoramax.layer.style"
 msgid "Layer style"
-msgstr ""
+msgstr "レイヤースタイル"
 
 #: view~dictionnary.panoramax.layer.style.age.1
 msgctxt "view~dictionnary.panoramax.layer.style.age.1"
 msgid "> 2 years"
-msgstr ""
+msgstr "> 2年"
 
 #: view~dictionnary.panoramax.layer.style.age.2
 msgctxt "view~dictionnary.panoramax.layer.style.age.2"
 msgid "< 2 years"
-msgstr ""
+msgstr "2年未満"
 
 #: view~dictionnary.panoramax.layer.style.age.3
 msgctxt "view~dictionnary.panoramax.layer.style.age.3"
 msgid "< 1 year"
-msgstr ""
+msgstr "1年未満"
 
 #: view~dictionnary.panoramax.layer.style.age.4
 msgctxt "view~dictionnary.panoramax.layer.style.age.4"
 msgid "< 1 month"
-msgstr ""
+msgstr "1か月未満"
 
 #: view~dictionnary.panoramax.layer.style.classic
 msgctxt "view~dictionnary.panoramax.layer.style.classic"
 msgid "Classic"
-msgstr ""
+msgstr "クラシック"
 
 #: view~dictionnary.panoramax.layer.style.date
 msgctxt "view~dictionnary.panoramax.layer.style.date"
 msgid "Capture date"
-msgstr ""
+msgstr "撮影日"
 
 #: view~dictionnary.panoramax.open.external
 msgctxt "view~dictionnary.panoramax.open.external"
 msgid "Open in Panoramax ↗"
-msgstr ""
+msgstr "パノラマックスで開く ↗"
 
 #: view~dictionnary.permalink.back
 msgctxt "view~dictionnary.permalink.back"
@@ -1419,57 +1446,57 @@ msgstr "‎戻る‎"
 #: view~dictionnary.permalink.clipboard
 msgctxt "view~dictionnary.permalink.clipboard"
 msgid "Permalink copied to clipboard"
-msgstr ""
+msgstr "パーマリンクがクリップボードにコピーされました"
 
 #: view~dictionnary.permalink.error.add
 msgctxt "view~dictionnary.permalink.error.add"
 msgid "Failed to insert the permalink record"
-msgstr ""
+msgstr "パーマリンク レコードの挿入に失敗しました"
 
 #: view~dictionnary.permalink.error.get.not.found
 msgctxt "view~dictionnary.permalink.error.get.not.found"
 msgid "The permalink does not exist"
-msgstr ""
+msgstr "パーマリンクが存在しません"
 
 #: view~dictionnary.permalink.error.parameters
 msgctxt "view~dictionnary.permalink.error.parameters"
 msgid "Wrong parameters given"
-msgstr ""
+msgstr "間違ったパラメータが指定されました"
 
 #: view~dictionnary.permalink.error.parameters.bbox
 msgctxt "view~dictionnary.permalink.error.parameters.bbox"
 msgid "Invalid bounding box"
-msgstr ""
+msgstr "無効な境界ボックス"
 
 #: view~dictionnary.permalink.get.error
 msgctxt "view~dictionnary.permalink.get.error"
 msgid "Cannot retrieve permalink"
-msgstr ""
+msgstr "パーマリンクを取得できません"
 
 #: view~dictionnary.permalink.history.clipboard
 msgctxt "view~dictionnary.permalink.history.clipboard"
 msgid "Copy to clipboard"
-msgstr ""
+msgstr "クリップボードにコピー"
 
 #: view~dictionnary.permalink.history.delete.all
 msgctxt "view~dictionnary.permalink.history.delete.all"
 msgid "Remove all permalinks from cache?"
-msgstr ""
+msgstr "キャッシュからすべてのパーマリンクを削除しますか?"
 
 #: view~dictionnary.permalink.history.delete.all.title
 msgctxt "view~dictionnary.permalink.history.delete.all.title"
 msgid "Clear history"
-msgstr ""
+msgstr "履歴をクリアする"
 
 #: view~dictionnary.permalink.history.delete.single
 msgctxt "view~dictionnary.permalink.history.delete.single"
 msgid "Remove selected permalink from cache?"
-msgstr ""
+msgstr "選択したパーマリンクをキャッシュから削除しますか?"
 
 #: view~dictionnary.permalink.history.delete.single.title
 msgctxt "view~dictionnary.permalink.history.delete.single.title"
 msgid "Remove permalink from cache"
-msgstr ""
+msgstr "キャッシュからパーマリンクを削除する"
 
 #: view~dictionnary.permalink.history.share
 msgctxt "view~dictionnary.permalink.history.share"
@@ -1479,17 +1506,17 @@ msgstr "‎共有‎"
 #: view~dictionnary.permalink.history.title
 msgctxt "view~dictionnary.permalink.history.title"
 msgid "Recent permalinks"
-msgstr ""
+msgstr "最近のパーマリンク"
 
 #: view~dictionnary.permalink.history.visit
 msgctxt "view~dictionnary.permalink.history.visit"
 msgid "Visit permalink"
-msgstr ""
+msgstr "パーマリンクにアクセス"
 
 #: view~dictionnary.permalink.new
 msgctxt "view~dictionnary.permalink.new"
 msgid "Create new permalink"
-msgstr ""
+msgstr "新しいパーマリンクを作成する"
 
 #: view~dictionnary.popup.msg.no.result
 msgctxt "view~dictionnary.popup.msg.no.result"
@@ -1581,7 +1608,7 @@ msgstr "縮尺"
 #: view~dictionnary.print.toolbar.scale.toggle
 msgctxt "view~dictionnary.print.toolbar.scale.toggle"
 msgid "Toggle between preset scales and custom value"
-msgstr ""
+msgstr "プリセットスケールとカスタム値を切り替える"
 
 #: view~dictionnary.project.admin.panel.info
 msgctxt "view~dictionnary.project.admin.panel.info"
@@ -1595,6 +1622,8 @@ msgid ""
 "the Lizmap configuration file (*.qgs.cfg). Is the Lizmap configuration file "
 "up to date?"
 msgstr ""
+"一部のレイヤーは WMS 機能 (*.qgs ファイル) にありますが、 Lizmap 構成ファイル (*.qgs.cfg) には見つかりません。 "
+"Lizmap 構成ファイルは最新ですか?"
 
 #: view~dictionnary.project.has.warnings
 msgctxt "view~dictionnary.project.has.warnings"
@@ -1615,7 +1644,7 @@ msgstr ""
 #: view~dictionnary.selectiontool.message.start
 msgctxt "view~dictionnary.selectiontool.message.start"
 msgid "Selection tool activated. Draw a shape on the map to select features."
-msgstr ""
+msgstr "選択ツールが有効になりました。マップ上に図形を描画してフィーチャを選択します。"
 
 #: view~dictionnary.selectiontool.results.more
 msgctxt "view~dictionnary.selectiontool.results.more"
@@ -1740,19 +1769,19 @@ msgstr "選択"
 #: view~dictionnary.snapping.digitizing.label
 msgctxt "view~dictionnary.snapping.digitizing.label"
 msgid "Activate snap on drawings/imported features"
-msgstr ""
+msgstr "図面/インポートされたフィーチャーのスナップをアクティブ化"
 
 #: view~dictionnary.snapping.digitizing.title
 msgctxt "view~dictionnary.snapping.digitizing.title"
 msgid "Snap on drawings"
-msgstr ""
+msgstr "図面にスナップ"
 
 #: view~dictionnary.snapping.list.disabled
 msgctxt "view~dictionnary.snapping.list.disabled"
 msgid ""
 "This layer is hidden. Turn the layer on in the layer panel to toggle "
 "snapping on it"
-msgstr ""
+msgstr "このレイヤーは非表示になっています。レイヤーパネルでレイヤーをオンにして、スナップを切り替えます。"
 
 #: view~dictionnary.snapping.list.title
 msgctxt "view~dictionnary.snapping.list.title"
@@ -1767,17 +1796,17 @@ msgstr "このレイヤーのスナップを切り替える"
 #: view~dictionnary.snapping.message.activated
 msgctxt "view~dictionnary.snapping.message.activated"
 msgid "Snapping has been automatically activated."
-msgstr ""
+msgstr "スナップが自動的に有効になりました。"
 
 #: view~dictionnary.snapping.selector.intersections.label
 msgctxt "view~dictionnary.snapping.selector.intersections.label"
 msgid "Snap on intersection"
-msgstr ""
+msgstr "交差点のスナップ"
 
 #: view~dictionnary.snapping.selector.vertex.label
 msgctxt "view~dictionnary.snapping.selector.vertex.label"
 msgid "Snap on vertex e lines"
-msgstr ""
+msgstr "頂点 e ラインにスナップ"
 
 #: view~dictionnary.snapping.title
 msgctxt "view~dictionnary.snapping.title"
@@ -1789,7 +1818,7 @@ msgctxt "view~dictionnary.startup.error"
 msgid ""
 "An error occurred while loading this map. Some necessary resources may "
 "temporarily be unavailable. Please try again later."
-msgstr ""
+msgstr "このマップのロード中にエラーが発生しました。一部の必要なリソースが一時的に利用できない場合があります。後でもう一度試してください。"
 
 #: view~dictionnary.startup.error.administrator
 msgctxt "view~dictionnary.startup.error.administrator"
@@ -1797,6 +1826,8 @@ msgid ""
 "Please notify the administrator of this map to <strong>connect</strong> and "
 "<strong>visit</strong> this map."
 msgstr ""
+"このマップの管理者に <strong>connect</strong> および <strong>visit</strong> "
+"このマップを通知してください。"
 
 #: view~dictionnary.startup.error.developer.tools
 msgctxt "view~dictionnary.startup.error.developer.tools"
@@ -1805,23 +1836,26 @@ msgid ""
 "\n"
 "Visit the administration panel and check in the log page if an HTTP request ended with an error related to this project."
 msgstr ""
+"Web ブラウザで「開発者ツール」を開くとヒントが見つかるかもしれません。通常は <kbd>F12</kbd>です。 「コンソール」タブと「ネットワーク」タブを確認します。\n"
+"\n"
+"管理パネルにアクセスし、HTTP リクエストがこのプロジェクトに関連するエラーで終了したかどうかをログ ページで確認します。"
 
 #: view~dictionnary.startup.features.empty
 msgctxt "view~dictionnary.startup.features.empty"
 msgid "No features to display"
-msgstr ""
+msgstr "表示する機能がありません"
 
 #: view~dictionnary.startup.features.error
 msgctxt "view~dictionnary.startup.features.error"
 msgid ""
 "Zooming to the feature given in the URL parameter is not possible: an error "
 "occurred while fetching the feature data."
-msgstr ""
+msgstr "URL パラメータで指定されたフィーチャにズームすることはできません。フィーチャ データの取得中にエラーが発生しました。"
 
 #: view~dictionnary.startup.features.loading
 msgctxt "view~dictionnary.startup.features.loading"
 msgid "Loading features, please wait…"
-msgstr ""
+msgstr "機能を読み込んでいます。お待ちください…"
 
 #: view~dictionnary.startup.goToProject
 msgctxt "view~dictionnary.startup.goToProject"
@@ -1844,6 +1878,8 @@ msgid ""
 "This map contains some additional user JavaScript scripts. This can be the "
 "cause of this message, try disabling them."
 msgstr ""
+"このマップには、追加のユーザー JavaScript "
+"スクリプトがいくつか含まれています。これがこのメッセージの原因である可能性があります。無効にしてみてください。"
 
 #: view~dictionnary.switcher.layer.export.title
 msgctxt "view~dictionnary.switcher.layer.export.title"
@@ -1853,12 +1889,12 @@ msgstr "エクスポート"
 #: view~dictionnary.switcher.layer.export.warn.less.features
 msgctxt "view~dictionnary.switcher.layer.export.warn.less.features"
 msgid "Select less features to export"
-msgstr ""
+msgstr "エクスポートするフィーチャの選択を減らします"
 
 #: view~dictionnary.switcher.layer.export.warn.no.features
 msgctxt "view~dictionnary.switcher.layer.export.warn.no.features"
 msgid "Select at least one feature to export"
-msgstr ""
+msgstr "エクスポートするフィーチャを少なくとも 1 つ選択してください"
 
 #: view~dictionnary.switcher.layer.export.warn.single.layer
 msgctxt "view~dictionnary.switcher.layer.export.warn.single.layer"
@@ -1888,7 +1924,7 @@ msgstr "停止"
 #: view~dictionnary.tooltip.loading.error
 msgctxt "view~dictionnary.tooltip.loading.error"
 msgid "An error prevented the tooltip data from loading"
-msgstr ""
+msgstr "エラーによりツールチップ データをロードできませんでした"
 
 #: view~dictionnary.tree.button.checkbox
 msgctxt "view~dictionnary.tree.button.checkbox"
@@ -1974,12 +2010,12 @@ msgstr "‎データが保存されました。‎"
 msgctxt "view~edition.form.error.text.widget"
 msgid ""
 "The value of \"%s\" could not be computed. Please contact the administrator."
-msgstr ""
+msgstr "「%s」の値を計算できませんでした。管理者にお問い合わせください。"
 
 #: view~edition.form.error.text.widget.details
 msgctxt "view~edition.form.error.text.widget.details"
 msgid "The value of \"%s\" could not be computed: %s"
-msgstr ""
+msgstr "「%s」の値を計算できませんでした: %s"
 
 #: view~edition.form.reset.label
 msgctxt "view~edition.form.reset.label"
@@ -2094,17 +2130,17 @@ msgstr "‎選択した地物に正しくリンクされています。‎"
 #: view~edition.linkaddedfeature.error.linkfeature.association
 msgctxt "view~edition.linkaddedfeature.error.linkfeature.association"
 msgid "The association of the new \"%s\" feature to the \"%s\" layer has failed"
-msgstr ""
+msgstr "新しい「%s」機能の「%s」レイヤーへの関連付けに失敗しました"
 
 #: view~edition.linkaddedfeature.error.linkfeature.invalid.parameters
 msgctxt "view~edition.linkaddedfeature.error.linkfeature.invalid.parameters"
 msgid "Required parameter for link the new feature are invalid"
-msgstr ""
+msgstr "新機能のリンクに必要なパラメータが無効です"
 
 #: view~edition.linkaddedfeature.success.linkfeature
 msgctxt "view~edition.linkaddedfeature.success.linkfeature"
 msgid "The new feature of layer \"%s\" was successfully linked to the layer \"%s\""
-msgstr ""
+msgstr "レイヤー「%s」の新機能がレイヤー「%s」に正常にリンクされました。"
 
 #: view~edition.message.error.bbox
 msgctxt "view~edition.message.error.bbox"
@@ -2203,7 +2239,7 @@ msgstr "‎フォームの保存に使用できるフィールドがありませ
 #: view~edition.message.error.upload.file
 msgctxt "view~edition.message.error.upload.file"
 msgid "Failed to upload file"
-msgstr ""
+msgstr "ファイルのアップロードに失敗しました"
 
 #: view~edition.message.error.upload.layer
 msgctxt "view~edition.message.error.upload.layer"
@@ -2495,12 +2531,12 @@ msgstr "描画"
 #: view~map.dxfexport.navbar.title
 msgctxt "view~map.dxfexport.navbar.title"
 msgid "DXF Export"
-msgstr ""
+msgstr "DXFエクスポート"
 
 #: view~map.dxfexport.toolbar.title
 msgctxt "view~map.dxfexport.toolbar.title"
 msgid "DXF Export"
-msgstr ""
+msgstr "DXFエクスポート"
 
 #: view~map.geolocate.navbar.title
 msgctxt "view~map.geolocate.navbar.title"
@@ -2845,7 +2881,7 @@ msgstr "値"
 #: view~map.portfolio.button.deactivate.help
 msgctxt "view~map.portfolio.button.deactivate.help"
 msgid "Deactivate the portfolio"
-msgstr ""
+msgstr "ポートフォリオを非アクティブ化する"
 
 #: view~map.portfolio.button.deactivate.label
 msgctxt "view~map.portfolio.button.deactivate.label"
@@ -2855,7 +2891,7 @@ msgstr "‎非アクティブ 化‎"
 #: view~map.portfolio.button.run.help
 msgctxt "view~map.portfolio.button.run.help"
 msgid "Run the portfolio"
-msgstr ""
+msgstr "ポートフォリオを実行する"
 
 #: view~map.portfolio.button.run.label
 msgctxt "view~map.portfolio.button.run.label"
@@ -2865,32 +2901,32 @@ msgstr "実行"
 #: view~map.portfolio.select.choose
 msgctxt "view~map.portfolio.select.choose"
 msgid "Choose a portfolio"
-msgstr ""
+msgstr "ポートフォリオを選択する"
 
 #: view~map.portfolio.select.emptyItem.label
 msgctxt "view~map.portfolio.select.emptyItem.label"
 msgid "No portfolio"
-msgstr ""
+msgstr "ポートフォリオなし"
 
 #: view~map.portfolio.select.help
 msgctxt "view~map.portfolio.select.help"
 msgid "Select a portfolio"
-msgstr ""
+msgstr "ポートフォリオを選択してください"
 
 #: view~map.portfolio.select.warning
 msgctxt "view~map.portfolio.select.warning"
 msgid "No portfolio selected"
-msgstr ""
+msgstr "ポートフォリオが選択されていません"
 
 #: view~map.portfolios.navbar.title
 msgctxt "view~map.portfolios.navbar.title"
 msgid "Portfolios"
-msgstr ""
+msgstr "ポートフォリオ"
 
 #: view~map.portfolios.toolbar.title
 msgctxt "view~map.portfolios.toolbar.title"
 msgid "Portfolios"
-msgstr ""
+msgstr "ポートフォリオ"
 
 #: view~map.print.navbar.title
 msgctxt "view~map.print.navbar.title"
@@ -2925,7 +2961,7 @@ msgstr "印刷/ファイル出力"
 #: view~map.search.clear
 msgctxt "view~map.search.clear"
 msgid "Clear search"
-msgstr ""
+msgstr "検索をクリア"
 
 #: view~map.search.nominatim.button
 msgctxt "view~map.search.nominatim.button"
@@ -3035,19 +3071,19 @@ msgstr "停止"
 #: view~map.toolbar.content.underway
 msgctxt "view~map.toolbar.content.underway"
 msgid "Underway…"
-msgstr ""
+msgstr "進行中…"
 
 #: view~map.tooltip.error
 msgctxt "view~map.tooltip.error"
 msgid ""
 "The tooltips of the layer \"%s\" could not be computed. Please contact the "
 "administrator."
-msgstr ""
+msgstr "レイヤー「%s」のツールチップを計算できませんでした。管理者にお問い合わせください。"
 
 #: view~map.tooltip.error.details
 msgctxt "view~map.tooltip.error.details"
 msgid "The tooltips of the layer \"%s\" could not be computed: %s"
-msgstr ""
+msgstr "レイヤー「%s」のツールチップを計算できませんでした: %s"
 
 #: view~map.tooltip.navbar.title
 msgctxt "view~map.tooltip.navbar.title"

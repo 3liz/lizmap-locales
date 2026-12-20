@@ -7,16 +7,16 @@
 # Stefano Campus <skampus@gmail.com>, 2026
 # Laurent Jouanneau <dev@ljouanneau.com>, 2026
 # Nicla Maria Notarangelo <nicla_n@yahoo.it>, 2026
-# rldhont <rldhont@gmail.com>, 2026
 # Ulisse Cavallini <github@cavallini.anonaddy.com>, 2026
+# rldhont <rldhont@gmail.com>, 2026
 # 
 msgid ""
 msgstr ""
 "Project-Id-Version: Lizmap Web Client 3.10 admin\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-26 18:53++0000\n"
+"POT-Creation-Date: 2026-12-16 16:16++0000\n"
 "PO-Revision-Date: 2025-06-25 09:34+0000\n"
-"Last-Translator: Ulisse Cavallini <github@cavallini.anonaddy.com>, 2026\n"
+"Last-Translator: rldhont <rldhont@gmail.com>, 2026\n"
 "Language-Team: Italian (https://app.transifex.com/3liz-1/teams/62012/it/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -120,8 +120,8 @@ msgstr "Configurazione Lizmap"
 
 #: admin~admin.configuration.repository.label
 msgctxt "admin~admin.configuration.repository.label"
-msgid "Repository"
-msgstr "Repository"
+msgid "Repositories"
+msgstr ""
 
 #: admin~admin.configuration.services.adminContactEmail.label
 msgctxt "admin~admin.configuration.services.adminContactEmail.label"
@@ -1382,6 +1382,11 @@ msgctxt "admin~admin.menu.server.label"
 msgid "Server"
 msgstr "Server"
 
+#: admin~admin.menu.toggle.label
+msgctxt "admin~admin.menu.toggle.label"
+msgid "Menu"
+msgstr ""
+
 #: admin~admin.permalink.manager.counter.delete.title
 msgctxt "admin~admin.permalink.manager.counter.delete.title"
 msgid "Delete permalink records"
@@ -2601,3 +2606,43 @@ msgstr "Lizmap - Qualcuno ha richiesto un account"
 msgctxt "admin~user.form.comment.label"
 msgid "Comments"
 msgstr "Commenti"
+
+#: admin~user.list.count
+msgctxt "admin~user.list.count"
+msgid "Users: %d"
+msgstr ""
+
+#: admin~user.list.count.filtered
+msgctxt "admin~user.list.count.filtered"
+msgid "Users: %d out of %d"
+msgstr ""
+
+#: admin~user.list.no.result
+msgctxt "admin~user.list.no.result"
+msgid "No user matches this search."
+msgstr ""
+
+#: admin~user.view.section.account
+msgctxt "admin~user.view.section.account"
+msgid "Account"
+msgstr "Account"
+
+#: admin~user.view.section.address
+msgctxt "admin~user.view.section.address"
+msgid "Address"
+msgstr ""
+
+#: admin~user.view.section.groups
+msgctxt "admin~user.view.section.groups"
+msgid "Groups"
+msgstr "Gruppi"
+
+#: admin~user.view.section.other
+msgctxt "admin~user.view.section.other"
+msgid "Comments and other information"
+msgstr ""
+
+#: admin~user.view.section.personal
+msgctxt "admin~user.view.section.personal"
+msgid "Personal information"
+msgstr ""
