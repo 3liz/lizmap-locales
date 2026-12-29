@@ -7,16 +7,16 @@
 # Stefano Campus <skampus@gmail.com>, 2025
 # rldhont <rldhont@gmail.com>, 2025
 # Nicla Maria Notarangelo <nicla_n@yahoo.it>, 2025
-# Ulisse Cavallini <github@cavallini.anonaddy.com>, 2026
 # Paolo Cavallini <cavallini@faunalia.it>, 2026
+# Ulisse Cavallini <github@cavallini.anonaddy.com>, 2026
 # 
 msgid ""
 msgstr ""
 "Project-Id-Version: Lizmap Web Client 3.9 view\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-26 18:58++0000\n"
+"POT-Creation-Date: 2026-12-16 16:17++0000\n"
 "PO-Revision-Date: 2025-01-24 10:32+0000\n"
-"Last-Translator: Paolo Cavallini <cavallini@faunalia.it>, 2026\n"
+"Last-Translator: Ulisse Cavallini <github@cavallini.anonaddy.com>, 2026\n"
 "Language-Team: Italian (https://app.transifex.com/3liz-1/teams/62012/it/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -292,12 +292,14 @@ msgid ""
 "The layer is not visible. Please zoom to a scale in which the features are "
 "visible."
 msgstr ""
+"Il layer non è visibile. Effettuare lo zoom ad una scala in cui gli elementi"
+" sono visibili."
 
 #: view~dictionnary.attributeLayers.toolbar.btn.data.createChildFeature.no.actived
 msgctxt ""
 "view~dictionnary.attributeLayers.toolbar.btn.data.createChildFeature.no.actived"
 msgid "An activated line is needed."
-msgstr ""
+msgstr "Selezionare una riga della tabella per creare un elemento figlio."
 
 #: view~dictionnary.attributeLayers.toolbar.btn.data.createChildFeature.title
 msgctxt ""
@@ -487,6 +489,8 @@ msgid ""
 "No metadata found. Make sure the projection of the FlatGeobuf file is the "
 "same as the current project"
 msgstr ""
+"Nessun metadato trovato. Verificare che la proiezione del file FlatGeobuf "
+"sia la stessa del progetto corrente"
 
 #: view~dictionnary.digitizing.toolbar.box
 msgctxt "view~dictionnary.digitizing.toolbar.box"
@@ -501,7 +505,7 @@ msgstr "Cerchio"
 #: view~dictionnary.digitizing.toolbar.color
 msgctxt "view~dictionnary.digitizing.toolbar.color"
 msgid "Pick drawing color"
-msgstr ""
+msgstr "Scegli il colore di disegno"
 
 #: view~dictionnary.digitizing.toolbar.deactivate
 msgctxt "view~dictionnary.digitizing.toolbar.deactivate"
@@ -535,12 +539,12 @@ msgstr "Elimina tutti gli elementi"
 #: view~dictionnary.digitizing.toolbar.freehand
 msgctxt "view~dictionnary.digitizing.toolbar.freehand"
 msgid "Freehand"
-msgstr ""
+msgstr "A mano libera"
 
 #: view~dictionnary.digitizing.toolbar.import
 msgctxt "view~dictionnary.digitizing.toolbar.import"
 msgid "Import GeoJSON, GPX, KML, zipped Shapefile or FlatGeobuf"
-msgstr ""
+msgstr "Importa file GeoJSON, GPX, KML, Shapefile zippato o FlatGeobuf"
 
 #: view~dictionnary.digitizing.toolbar.line
 msgctxt "view~dictionnary.digitizing.toolbar.line"
@@ -575,12 +579,12 @@ msgstr "Ruota la geometria selezionata"
 #: view~dictionnary.digitizing.toolbar.save
 msgctxt "view~dictionnary.digitizing.toolbar.save"
 msgid "Save drawing in the browser"
-msgstr ""
+msgstr "Salva il disegno nel browser"
 
 #: view~dictionnary.digitizing.toolbar.save.remove
 msgctxt "view~dictionnary.digitizing.toolbar.save.remove"
 msgid "Remove drawing from the browser"
-msgstr ""
+msgstr "Rimuovi il disegno dal browser"
 
 #: view~dictionnary.digitizing.toolbar.save.state
 msgctxt "view~dictionnary.digitizing.toolbar.save.state"
@@ -650,6 +654,10 @@ msgid ""
 "\n"
 "Do you wish to continue?"
 msgstr ""
+"Stai per creare un nuovo oggetto figlio per l'oggetto attualmente in modifica. \n"
+"Controlla di aver salvato le tue modifiche all'oggetto attuale prima di procedere.\n"
+"\n"
+"Vuoi continuare?"
 
 #: view~dictionnary.edition.confirm.paste
 msgctxt "view~dictionnary.edition.confirm.paste"
@@ -670,12 +678,18 @@ msgid ""
 "\n"
 "will also be deleted"
 msgstr ""
+"Eliminare l'elemento selezionato? \n"
+"\n"
+"Anche i collegamenti con i seguenti layer:\n"
+" %s \n"
+"\n"
+"verranno eliminati"
 
 #: view~dictionnary.edition.confirm.pivot.unlink
 msgctxt "view~dictionnary.edition.confirm.pivot.unlink"
 msgid ""
 "Are you sure you want to unlink the selected feature from the \"%l\" layer?"
-msgstr ""
+msgstr "Sei sicuro di voler scollegare l'elemento selezionato dal layer \"%l\"?"
 
 #: view~dictionnary.edition.confirm.restart-drawing
 msgctxt "view~dictionnary.edition.confirm.restart-drawing"
@@ -718,7 +732,7 @@ msgstr "Incolla la geometria"
 #: view~dictionnary.edition.link.pivot.add
 msgctxt "view~dictionnary.edition.link.pivot.add"
 msgid "The new record will be linked to the feature ID \"%f\" of the \"%l\" layer"
-msgstr ""
+msgstr "Il nuovo record sarà collegato all'elemento con ID \"%f\" del layer \"%l\""
 
 #: view~dictionnary.edition.message.error.fetch.form
 msgctxt "view~dictionnary.edition.message.error.fetch.form"
@@ -779,11 +793,13 @@ msgid ""
 "You should fill in the form correctly in order to create a new feature after"
 " splitting the geometry."
 msgstr ""
+"Devi compilare correttamente il modulo per creare un nuovo elemento dopo "
+"aver diviso la geometria."
 
 #: view~dictionnary.edition.splitfeat.tech.error
 msgctxt "view~dictionnary.edition.splitfeat.tech.error"
 msgid "A technical error occurred. The split cannot be done."
-msgstr ""
+msgstr "Errore tecnico. La divisione non può essere eseguita."
 
 #: view~dictionnary.edition.title
 msgctxt "view~dictionnary.edition.title"
@@ -986,7 +1002,7 @@ msgstr "Indagine"
 #: view~dictionnary.layer.export.right.required
 msgctxt "view~dictionnary.layer.export.right.required"
 msgid "The right to export this layer is required."
-msgstr ""
+msgstr "È necessario il permesso di esportazione per questo layer."
 
 #: view~dictionnary.layer.export.started
 msgctxt "view~dictionnary.layer.export.started"
@@ -1139,6 +1155,21 @@ msgctxt "view~dictionnary.navbar.previous.hover"
 msgid "Previous"
 msgstr "Zoom precedente"
 
+#: view~dictionnary.navbar.rotatenorth.hover
+msgctxt "view~dictionnary.navbar.rotatenorth.hover"
+msgid "Reset rotation to north — long-press to lock"
+msgstr ""
+
+#: view~dictionnary.navbar.rotatenorth.locked
+msgctxt "view~dictionnary.navbar.rotatenorth.locked"
+msgid "Rotation locked to north. Long-press the needle again to unlock."
+msgstr ""
+
+#: view~dictionnary.navbar.rotatenorth.unlocked
+msgctxt "view~dictionnary.navbar.rotatenorth.unlocked"
+msgid "Rotation unlocked."
+msgstr ""
+
 #: view~dictionnary.navbar.slider.hover
 msgctxt "view~dictionnary.navbar.slider.hover"
 msgid "Slide to zoom in or out"
@@ -1271,6 +1302,9 @@ msgid ""
 "the Lizmap configuration file (*.qgs.cfg). Is the Lizmap configuration file "
 "up to date?"
 msgstr ""
+"Alcuni livelli sono presenti nelle capabilities WMS (file *.qgs) ma non sono"
+" presenti nel file di configurazione di Lizmap (*.qgs.cfg). Il file di "
+"configurazione di Lizmap è aggiornato?"
 
 #: view~dictionnary.project.has.warnings
 msgctxt "view~dictionnary.project.has.warnings"
@@ -1424,6 +1458,8 @@ msgid ""
 "This layer is hidden. Turn the layer on in the layer panel to toggle "
 "snapping on it"
 msgstr ""
+"Questo layer è nascosto. Attivalo nel pannello dei layer per abilitare o "
+"disabilitare l'aggancio"
 
 #: view~dictionnary.snapping.list.title
 msgctxt "view~dictionnary.snapping.list.title"
@@ -1465,6 +1501,9 @@ msgid ""
 "\n"
 "Visit the administration panel and check in the log page if an HTTP request ended with an error related to this project."
 msgstr ""
+"Potresti trovare dei dettagli aggiuntivi negli \"Strumenti per sviluppatori\" del tuo browser. È solitamente possibile aprirli con il tasto <kbd>F12</kbd>. Controlla le schede \"Console\" e \"Rete\".\n"
+"\n"
+"Accedi al pannello di amministrazione e verifica nella pagina dei log se una richiesta HTTP relativa a questo progetto è terminata con un errore."
 
 #: view~dictionnary.startup.features.empty
 msgctxt "view~dictionnary.startup.features.empty"
@@ -1506,6 +1545,8 @@ msgid ""
 "This map contains some additional user JavaScript scripts. This can be the "
 "cause of this message, try disabling them."
 msgstr ""
+"Sono presenti alcuni script JavaScript personalizzati, che potrebbero "
+"causare questo messaggio, prova a disabilitarli."
 
 #: view~dictionnary.switcher.layer.export.title
 msgctxt "view~dictionnary.switcher.layer.export.title"
@@ -1515,12 +1556,12 @@ msgstr "Esporta"
 #: view~dictionnary.switcher.layer.export.warn.less.features
 msgctxt "view~dictionnary.switcher.layer.export.warn.less.features"
 msgid "Select less features to export"
-msgstr ""
+msgstr "Seleziona un numero minore di elementi da esportare"
 
 #: view~dictionnary.switcher.layer.export.warn.no.features
 msgctxt "view~dictionnary.switcher.layer.export.warn.no.features"
 msgid "Select at least one feature to export"
-msgstr ""
+msgstr "Seleleziona almeno un elemento da esportare"
 
 #: view~dictionnary.switcher.layer.export.warn.single.layer
 msgctxt "view~dictionnary.switcher.layer.export.warn.single.layer"
@@ -1550,7 +1591,7 @@ msgstr "Stop"
 #: view~dictionnary.tooltip.loading.error
 msgctxt "view~dictionnary.tooltip.loading.error"
 msgid "An error prevented the tooltip data from loading"
-msgstr ""
+msgstr "Un errore ha impedito il caricamento dei suggerimenti mappa"
 
 #: view~dictionnary.tree.button.checkbox
 msgctxt "view~dictionnary.tree.button.checkbox"
@@ -1637,11 +1678,13 @@ msgctxt "view~edition.form.error.text.widget"
 msgid ""
 "The value of \"%s\" could not be computed. Please contact the administrator."
 msgstr ""
+"Non è stato possibile calcolare il valore di \"%s\". Contatta "
+"l'amministratore."
 
 #: view~edition.form.error.text.widget.details
 msgctxt "view~edition.form.error.text.widget.details"
 msgid "The value of \"%s\" could not be computed: %s"
-msgstr ""
+msgstr "Non è stato possibile calcolare il valore di \"%s\": %s"
 
 #: view~edition.form.reset.label
 msgctxt "view~edition.form.reset.label"
@@ -1878,7 +1921,7 @@ msgstr "Non c'è nessun campo disponibile per salvare il modulo."
 #: view~edition.message.error.upload.file
 msgctxt "view~edition.message.error.upload.file"
 msgid "Failed to upload file"
-msgstr ""
+msgstr "Caricamento del file non riuscito"
 
 #: view~edition.message.error.upload.layer
 msgctxt "view~edition.message.error.upload.layer"
@@ -2661,11 +2704,14 @@ msgid ""
 "The tooltips of the layer \"%s\" could not be computed. Please contact the "
 "administrator."
 msgstr ""
+"Non è stato possibile calcolare i suggerimenti mappa per il layer \"%s\". "
+"Contatta l'amministratore."
 
 #: view~map.tooltip.error.details
 msgctxt "view~map.tooltip.error.details"
 msgid "The tooltips of the layer \"%s\" could not be computed: %s"
 msgstr ""
+"Non è stato possibile calcolare i suggerimenti mappa per il layer \"%s\": %s"
 
 #: view~map.tooltip.navbar.title
 msgctxt "view~map.tooltip.navbar.title"
