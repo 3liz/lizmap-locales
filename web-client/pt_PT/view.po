@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Lizmap locales\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-26 18:50++0000\n"
+"POT-Creation-Date: 2026-12-16 16:15++0000\n"
 "PO-Revision-Date: 2016-04-05 14:52+0000\n"
 "Last-Translator: José Macau <jose.macau@gmail.com>, 2016-2018,2020,2022-2024,2026\n"
 "Language-Team: Portuguese (http://app.transifex.com/3liz-1/lizmap-locales/language/pt/)\n"
@@ -1317,6 +1317,21 @@ msgctxt "view~dictionnary.navbar.previous.hover"
 msgid "Previous"
 msgstr "Anterior"
 
+#: view~dictionnary.navbar.rotatenorth.hover
+msgctxt "view~dictionnary.navbar.rotatenorth.hover"
+msgid "Reset rotation to north — long-press to lock"
+msgstr "Repor rotação para norte — manter premido para bloquear"
+
+#: view~dictionnary.navbar.rotatenorth.locked
+msgctxt "view~dictionnary.navbar.rotatenorth.locked"
+msgid "Rotation locked to north. Long-press the needle again to unlock."
+msgstr "Rotação bloqueada a norte. Manter a agulha novamente premida para desbloquear."
+
+#: view~dictionnary.navbar.rotatenorth.unlocked
+msgctxt "view~dictionnary.navbar.rotatenorth.unlocked"
+msgid "Rotation unlocked."
+msgstr "Rotação desbloqueada."
+
 #: view~dictionnary.navbar.slider.hover
 msgctxt "view~dictionnary.navbar.slider.hover"
 msgid "Slide to zoom in or out"
@@ -2544,6 +2559,11 @@ msgstr "A carregar mapa"
 msgctxt "view~map.locatemenu.title"
 msgid "Locating"
 msgstr "Localização"
+
+#: view~map.maindock.close
+msgctxt "view~map.maindock.close"
+msgid "Display the map"
+msgstr "Mostrar o mapa"
 
 #: view~map.map
 msgctxt "view~map.map"

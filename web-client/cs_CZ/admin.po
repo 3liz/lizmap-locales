@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Lizmap locales\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-26 18:50++0000\n"
+"POT-Creation-Date: 2026-12-16 16:15++0000\n"
 "PO-Revision-Date: 2016-04-05 14:51+0000\n"
 "Last-Translator: Jiří Podhorecký <jirka.p@volny.cz>, 2023-2026\n"
 "Language-Team: Czech (http://app.transifex.com/3liz-1/lizmap-locales/language/cs/)\n"
@@ -113,8 +113,8 @@ msgstr "Konfigurace Lizmapu"
 
 #: admin~admin.configuration.repository.label
 msgctxt "admin~admin.configuration.repository.label"
-msgid "Repository"
-msgstr "Repozitáře"
+msgid "Repositories"
+msgstr ""
 
 #: admin~admin.configuration.services.adminContactEmail.label
 msgctxt "admin~admin.configuration.services.adminContactEmail.label"
@@ -1288,6 +1288,11 @@ msgctxt "admin~admin.menu.server.label"
 msgid "Server"
 msgstr "Server"
 
+#: admin~admin.menu.toggle.label
+msgctxt "admin~admin.menu.toggle.label"
+msgid "Menu"
+msgstr ""
+
 #: admin~admin.permalink.manager.counter.delete.title
 msgctxt "admin~admin.permalink.manager.counter.delete.title"
 msgid "Delete permalink records"
@@ -2391,3 +2396,43 @@ msgstr "Lizmap - Někdo požádal o účet"
 msgctxt "admin~user.form.comment.label"
 msgid "Comments"
 msgstr "Poznámka"
+
+#: admin~user.list.count
+msgctxt "admin~user.list.count"
+msgid "Users: %d"
+msgstr ""
+
+#: admin~user.list.count.filtered
+msgctxt "admin~user.list.count.filtered"
+msgid "Users: %d out of %d"
+msgstr ""
+
+#: admin~user.list.no.result
+msgctxt "admin~user.list.no.result"
+msgid "No user matches this search."
+msgstr ""
+
+#: admin~user.view.section.account
+msgctxt "admin~user.view.section.account"
+msgid "Account"
+msgstr ""
+
+#: admin~user.view.section.address
+msgctxt "admin~user.view.section.address"
+msgid "Address"
+msgstr ""
+
+#: admin~user.view.section.groups
+msgctxt "admin~user.view.section.groups"
+msgid "Groups"
+msgstr "Skupiny"
+
+#: admin~user.view.section.other
+msgctxt "admin~user.view.section.other"
+msgid "Comments and other information"
+msgstr ""
+
+#: admin~user.view.section.personal
+msgctxt "admin~user.view.section.personal"
+msgid "Personal information"
+msgstr ""

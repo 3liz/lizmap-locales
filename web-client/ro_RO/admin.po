@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Lizmap locales\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-26 18:50++0000\n"
+"POT-Creation-Date: 2026-12-16 16:15++0000\n"
 "PO-Revision-Date: 2016-04-05 14:51+0000\n"
 "Last-Translator: Igor Sorocean <sorocean.igor@gmail.com>, 2020-2026\n"
 "Language-Team: Romanian (http://app.transifex.com/3liz-1/lizmap-locales/language/ro/)\n"
@@ -110,8 +110,8 @@ msgstr "Configurare Lizmap"
 
 #: admin~admin.configuration.repository.label
 msgctxt "admin~admin.configuration.repository.label"
-msgid "Repository"
-msgstr "Depozit de date"
+msgid "Repositories"
+msgstr "Depozite"
 
 #: admin~admin.configuration.services.adminContactEmail.label
 msgctxt "admin~admin.configuration.services.adminContactEmail.label"
@@ -1285,6 +1285,11 @@ msgctxt "admin~admin.menu.server.label"
 msgid "Server"
 msgstr "Server"
 
+#: admin~admin.menu.toggle.label
+msgctxt "admin~admin.menu.toggle.label"
+msgid "Menu"
+msgstr "Meniu"
+
 #: admin~admin.permalink.manager.counter.delete.title
 msgctxt "admin~admin.permalink.manager.counter.delete.title"
 msgid "Delete permalink records"
@@ -2372,12 +2377,12 @@ msgctxt "admin~user.email.admin.newsamlaccount.body"
 msgid ""
 "A new user has been authenticated with SAML and his account has been "
 "created, with the login %s and the e-mail %s."
-msgstr ""
+msgstr "Un utilizator nou a fost autentificat prin SAML și i s-a creat contul, cu numele de utilizator %s și adresa de e-mail %s."
 
 #: admin~user.email.admin.newsamlaccount.subject
 msgctxt "admin~user.email.admin.newsamlaccount.subject"
 msgid "Lizmap - A new account has been created automatically"
-msgstr ""
+msgstr "Lizmap - A fost creat automat un cont nou"
 
 #: admin~user.email.admin.subject
 msgctxt "admin~user.email.admin.subject"
@@ -2388,3 +2393,43 @@ msgstr "Lizmap - Cineva a solicitat un cont"
 msgctxt "admin~user.form.comment.label"
 msgid "Comments"
 msgstr "Comentarii"
+
+#: admin~user.list.count
+msgctxt "admin~user.list.count"
+msgid "Users: %d"
+msgstr "Utilizatori: %d"
+
+#: admin~user.list.count.filtered
+msgctxt "admin~user.list.count.filtered"
+msgid "Users: %d out of %d"
+msgstr "Utilizatori: %d din totalul de %d"
+
+#: admin~user.list.no.result
+msgctxt "admin~user.list.no.result"
+msgid "No user matches this search."
+msgstr "Niciun utilizator nu corespunde acestei căutări."
+
+#: admin~user.view.section.account
+msgctxt "admin~user.view.section.account"
+msgid "Account"
+msgstr "Cont"
+
+#: admin~user.view.section.address
+msgctxt "admin~user.view.section.address"
+msgid "Address"
+msgstr "Adresă"
+
+#: admin~user.view.section.groups
+msgctxt "admin~user.view.section.groups"
+msgid "Groups"
+msgstr "Grupuri"
+
+#: admin~user.view.section.other
+msgctxt "admin~user.view.section.other"
+msgid "Comments and other information"
+msgstr "Comentarii și alte informații"
+
+#: admin~user.view.section.personal
+msgctxt "admin~user.view.section.personal"
+msgid "Personal information"
+msgstr "Date cu caracter personal"

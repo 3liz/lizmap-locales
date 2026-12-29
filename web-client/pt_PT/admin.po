@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Lizmap locales\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-26 18:50++0000\n"
+"POT-Creation-Date: 2026-12-16 16:15++0000\n"
 "PO-Revision-Date: 2016-04-05 14:51+0000\n"
 "Last-Translator: José Macau <jose.macau@gmail.com>, 2017-2020,2022-2024,2026\n"
 "Language-Team: Portuguese (http://app.transifex.com/3liz-1/lizmap-locales/language/pt/)\n"
@@ -114,8 +114,8 @@ msgstr "Configuração do Lizmap"
 
 #: admin~admin.configuration.repository.label
 msgctxt "admin~admin.configuration.repository.label"
-msgid "Repository"
-msgstr "Repositório"
+msgid "Repositories"
+msgstr "Repositórios"
 
 #: admin~admin.configuration.services.adminContactEmail.label
 msgctxt "admin~admin.configuration.services.adminContactEmail.label"
@@ -1289,6 +1289,11 @@ msgctxt "admin~admin.menu.server.label"
 msgid "Server"
 msgstr "Servidor"
 
+#: admin~admin.menu.toggle.label
+msgctxt "admin~admin.menu.toggle.label"
+msgid "Menu"
+msgstr "Menu"
+
 #: admin~admin.permalink.manager.counter.delete.title
 msgctxt "admin~admin.permalink.manager.counter.delete.title"
 msgid "Delete permalink records"
@@ -2392,3 +2397,43 @@ msgstr "Lizmap - Alguém solicitou uma conta"
 msgctxt "admin~user.form.comment.label"
 msgid "Comments"
 msgstr "Comentários"
+
+#: admin~user.list.count
+msgctxt "admin~user.list.count"
+msgid "Users: %d"
+msgstr "Utilizadores: %d"
+
+#: admin~user.list.count.filtered
+msgctxt "admin~user.list.count.filtered"
+msgid "Users: %d out of %d"
+msgstr "Utilizadores: %d de %d"
+
+#: admin~user.list.no.result
+msgctxt "admin~user.list.no.result"
+msgid "No user matches this search."
+msgstr "Nenhum utilizador corresponde a esta pesquisa."
+
+#: admin~user.view.section.account
+msgctxt "admin~user.view.section.account"
+msgid "Account"
+msgstr "Utilizador"
+
+#: admin~user.view.section.address
+msgctxt "admin~user.view.section.address"
+msgid "Address"
+msgstr "Endereço"
+
+#: admin~user.view.section.groups
+msgctxt "admin~user.view.section.groups"
+msgid "Groups"
+msgstr "Grupos"
+
+#: admin~user.view.section.other
+msgctxt "admin~user.view.section.other"
+msgid "Comments and other information"
+msgstr "Comentários e outras informações"
+
+#: admin~user.view.section.personal
+msgctxt "admin~user.view.section.personal"
+msgid "Personal information"
+msgstr "Informações pessoais"
